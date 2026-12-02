@@ -1,0 +1,88 @@
+name: Render Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      style:
+        description: "Gaya video"
+        required: true
+        default: "inside-out"
+        type: choice
+        options:
+          - inside-out
+          - stick-story
+          - paper-atlas
+          - deep-dive
+          - night-file
+          - tall-tale
+      name:
+        description: "Nama proyek (tanpa spasi)"
+        required: true
+        default: "video-pertama"
+        type: string
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Ambil repo ini
+        uses: actions/checkout@v4
+
+      - name: Siapkan Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Siapkan Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Pasang FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version
+          google-chrome --version || chromium --version
+          node -v
+          python3 --version
+
+      - name: Cache model dan venv
+        uses: actions/cache@v4
+        with:
+          path: ~/.faceless-shorts
+          key: faceless-v1-${{ runner.os }}
+
+      - name: Setup skill (All set)
+        run: bash scripts/setup.sh
+
+      - name: Render contoh gaya terpilih
+        env:
+          SOFTWARE_GL: "1"
+        run: |
+          set -e
+          STYLE="${{ inputs.style }}"
+          NAME="${{ inputs.name }}"
+          bash scripts/new_video.sh "$STYLE" "$NAME"
+          PROJ="$HOME/faceless-shorts/$NAME"
+          cd "$PROJ"
+          "$GITHUB_WORKSPACE/scripts/py" "$GITHUB_WORKSPACE/scripts/voice.py" .
+          "$GITHUB_WORKSPACE/scripts/py" "$GITHUB_WORKSPACE/scripts/words.py" .
+          node tools/capture.mjs check
+          node tools/capture.mjs cues
+          "$GITHUB_WORKSPACE/scripts/py" tools/mix.py .
+          node tools/capture.mjs sheet review/all.jpg 1 10
+          node tools/capture.mjs video "renders/$NAME.mp4"
+          ls -lh renders/
+          echo "PROJ=$PROJ" >> "$GITHUB_ENV"
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+
+      - name: Upload hasil video
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-hasil
+          path: |
+            /home/runner/faceless-shorts/${{ inputs.name }}/renders/*.mp4
+            /home/runner/faceless-shorts/${{ inputs.name }}/review/all.jpg
+          if-no-files-found: error
