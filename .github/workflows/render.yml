@@ -57,7 +57,7 @@ jobs:
       - name: Setup skill (All set)
         run: bash scripts/setup.sh
 
-      - name: Render contoh gaya terpilih
+      - name: Render proyek
         env:
           SOFTWARE_GL: "1"
         run: |
@@ -66,13 +66,22 @@ jobs:
           NAME="${{ inputs.name }}"
           bash scripts/new_video.sh "$STYLE" "$NAME"
           PROJ="$HOME/faceless-shorts/$NAME"
+          # Proyek custom di repo: timpa script + shots contoh dengan versi proyek.
+          if [ -f "projects/$NAME/script.json" ]; then
+            cp "projects/$NAME/script.json" "$PROJ/script.json"
+            echo "custom script.json dipakai"
+          fi
+          if [ -f "projects/$NAME/shots.js" ]; then
+            cp "projects/$NAME/shots.js" "$PROJ/src/shots.js"
+            echo "custom shots.js dipakai"
+          fi
           cd "$PROJ"
           "$GITHUB_WORKSPACE/scripts/py" "$GITHUB_WORKSPACE/scripts/voice.py" .
           "$GITHUB_WORKSPACE/scripts/py" "$GITHUB_WORKSPACE/scripts/words.py" .
           node tools/capture.mjs check
           node tools/capture.mjs cues
           "$GITHUB_WORKSPACE/scripts/py" tools/mix.py .
-          node tools/capture.mjs sheet review/all.jpg 1 10
+          node tools/capture.mjs sheet review/all.jpg 0.5 10
           node tools/capture.mjs video "renders/$NAME.mp4"
           ls -lh renders/
           echo "PROJ=$PROJ" >> "$GITHUB_ENV"
