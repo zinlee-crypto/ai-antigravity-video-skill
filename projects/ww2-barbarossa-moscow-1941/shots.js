@@ -659,3 +659,468 @@ export function buildShots() {
       if (lt > re2) K.slip('ALMOST IN REACH', 540, 1490, eob(seg(lt, re2, re2 + 0.3)), 0.02, 44);
     } });
     cue(st, 'whoosh'); cue(st + re2, 'pop'); }
+
+  // 47 · The generals begged Hitler: strike now, take Moscow.
+  { const st = cut_(46), be = Wd('begged', 46) - st;
+    add({ id: 'S47', at: st, cam: [620, 600], zoom: 0.14, note: 'Moscow, the generals beg to strike now', draw(lt, d, t) {
+      easternMap();
+      ctx.save(); ctx.globalAlpha = 0.3 + 0.15 * Math.sin(t * 2); circle(620, 600, 45, P.gold); ctx.restore();
+      if (lt > be) K.slip('STRIKE NOW', 540, 1490, eob(seg(lt, be, be + 0.3)), -0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + be, 'pop'); }
+
+  // 48 · But Hitler had other plans.
+  { const st = cut_(47), pl = Wd('plans', 47) - st;
+    add({ id: 'S48', at: st, cam: [540, 900], zoom: 0.08, note: 'wide map — other plans', draw(lt, d, t) {
+      easternMap();
+      if (lt > pl) K.slip('OTHER PLANS', 540, 1490, eob(seg(lt, pl, pl + 0.3)), 0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + pl, 'pop'); }
+
+  // 49 · He turned the tanks south, toward Ukraine.
+  { const st = cut_(48), uk = Wd('ukraine', 48) - st;
+    add({ id: 'S49', at: st, cam: [540, 900], zoom: 0.08, note: 'the diversion route bends south to Ukraine', draw(lt, d, t) {
+      easternMap();
+      route(DIVERSION, eio(clamp(lt / (d * 0.7))), P.ink);
+      if (lt > uk) K.slip('SOUTH, TO UKRAINE', 540, 1490, eob(seg(lt, uk, uk + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st, 'slide', { dur: 1.6, gain: 0.7 }); cue(st + uk, 'pop'); }
+
+  // 50 · The drive on Moscow would have to wait.
+  { const st = cut_(49), wa2 = Wd('wait', 49) - st;
+    add({ id: 'S50', at: st, cam: [540, 900], zoom: 0.08, note: 'the Moscow arrow fades, the diversion stands', draw(lt, d, t) {
+      easternMap();
+      ctx.save(); ctx.globalAlpha = 0.35; route(ARROW_C, 1, P.ink); ctx.restore();
+      route(DIVERSION, 1, P.ink);
+      if (lt > wa2) K.slip('MOSCOW MUST WAIT', 540, 1490, eob(seg(lt, wa2, wa2 + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + wa2, 'pop'); }
+
+  // 51 · It was a delay of five weeks.
+  { const st = cut_(50), de2 = Wd('delay', 50) - st;
+    add({ id: 'S51', at: st, cam: [540, 900], zoom: 0.08, note: '5 WEEKS ribbon — the fateful delay', draw(lt, d, t) {
+      easternMap();
+      K.ribbon('5 WEEKS', 540, 340, eob(seg(lt, 0.1, 0.4)), 85);
+      if (lt > de2) K.slip('A DELAY OF 5 WEEKS', 540, 1490, eob(seg(lt, de2, de2 + 0.3)), -0.02, 40);
+    } });
+    cue(st, 'whoosh'); cue(st + de2, 'pop'); }
+
+  // 52 · Five weeks the Soviet Union would use well.
+  { const st = cut_(51), we2 = Wd('weeks', 51) - st;
+    add({ id: 'S52', at: st, cam: [540, 900], zoom: 0.08, note: 'the delay, used well', draw(lt, d, t) {
+      easternMap();
+      if (lt > we2) K.slip('FIVE WEEKS — USED WELL', 540, 1490, eob(seg(lt, we2, we2 + 0.3)), 0.02, 36);
+    } });
+    cue(st, 'whoosh'); cue(st + we2, 'pop'); }
+
+  // 53 · Meanwhile, the German advance rolled on, unstoppable — or so it seemed.
+  { const st = cut_(52), un = Wd('unstoppable', 52) - st;
+    add({ id: 'S53', at: st, cam: [540, 900], zoom: 0.08, note: 'all three arrows run the whole front again', draw(lt, d, t) {
+      easternMap();
+      route(ARROW_N, 1, P.ink);
+      route(ARROW_C, 1, P.ink);
+      route(ARROW_S, 1, P.ink);
+      if (lt > un) K.slip('UNSTOPPABLE?', 540, 1490, eob(seg(lt, un, un + 0.3)), -0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + un, 'pop'); }
+
+  // 54 · Town after town, river after river, falling to the panzers.
+  { const st = cut_(53), to = Wd('town', 53) - st;
+    add({ id: 'S54', at: st, cam: [540, 900], zoom: 0.08, note: 'ruins rise on the eastern land', draw(lt, d, t) {
+      easternMap();
+      ruins(600, 900, 0.5);
+      if (lt > to) K.slip('TOWN AFTER TOWN', 540, 1490, eob(seg(lt, to, to + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + to, 'thud'); }
+
+  // 55 · The Red Army was losing millions of men.
+  { const st = cut_(54), mi4 = Wd('millions', 54) - st;
+    add({ id: 'S55', at: st, cam: [540, 900], zoom: 0.08, note: 'the wide map, heavy losses', draw(lt, d, t) {
+      easternMap();
+      if (lt > mi4) K.slip('LOSING MILLIONS', 540, 1490, eob(seg(lt, mi4, mi4 + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + mi4, 'pop'); }
+
+  // 56 · But Russia is vast, and vastness itself is a weapon.
+  { const st = cut_(55), va = Wd('vast', 55) - st;
+    add({ id: 'S56', at: st, cam: [540, 900], zoom: 0.08, note: 'the vast eastern land fills the frame', draw(lt, d, t) {
+      easternMap();
+      ctx.save(); ctx.globalAlpha = 0.12 + 0.06 * Math.sin(t); cut(P_poly(USSR), P.gold, { shadow: 0, edge: 0 }); ctx.restore();
+      if (lt > va) K.slip('VASTNESS IS A WEAPON', 540, 1490, eob(seg(lt, va, va + 0.3)), 0.02, 38);
+    } });
+    cue(st, 'whoosh'); cue(st + va, 'pop'); }
+
+  // ── ACT 3 · MOSCOW PREPARES (lines 57–70) ──
+
+  // 57 · While the panzers fought in Ukraine, Moscow prepared.
+  { const st = cut_(56), pr2 = Wd('prepared', 56) - st;
+    add({ id: 'S57', at: st, cam: [620, 600], zoom: 0.14, note: 'zoom to Moscow — the city prepares', draw(lt, d, t) {
+      easternMap();
+      if (lt > pr2) K.slip('MOSCOW PREPARED', 540, 1490, eob(seg(lt, pr2, pr2 + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + pr2, 'pop'); }
+
+  // 58 · The Soviets dug trenches, built defenses, and moved factories.
+  { const st = cut_(57), tr2 = Wd('trenches', 57) - st;
+    add({ id: 'S58', at: st, cam: [620, 600], zoom: 0.14, note: 'crimson defence arcs rise west of Moscow', draw(lt, d, t) {
+      easternMap();
+      const p = eio(clamp(lt / (d * 0.7)));
+      defRing(620, 600, 70, p);
+      defRing(620, 600, 110, p);
+      if (lt > tr2) K.slip('TRENCHES. DEFENSES.', 540, 1490, eob(seg(lt, tr2, tr2 + 0.3)), 0.02, 38);
+    } });
+    cue(st, 'whoosh'); cue(st + tr2, 'pop'); }
+
+  // 59 · Fifteen hundred factories were taken apart and shipped east,
+  { const st = cut_(58), fa2 = Wd('factories', 58) - st;
+    add({ id: 'S59', at: st, cam: [620, 600], zoom: 0.14, note: 'factory boxes slide east across the map', draw(lt, d, t) {
+      easternMap();
+      const q = eio(clamp(lt / d));
+      factoryBox(700 + q * 120, 700, 1);
+      factoryBox(700 + q * 120, 750, 1);
+      factoryBox(700 + q * 120, 800, 1);
+      if (lt > fa2) K.slip('1,500 FACTORIES EAST', 540, 1490, eob(seg(lt, fa2, fa2 + 0.3)), -0.02, 40);
+    } });
+    cue(st, 'whoosh'); cue(st, 'slide', { dur: 1.6, gain: 0.7 }); cue(st + fa2, 'pop'); }
+
+  // 60 · beyond the Ural Mountains, beyond the reach of German bombers.
+  { const st = cut_(59), ur = Wd('ural', 59) - st;
+    add({ id: 'S60', at: st, cam: [540, 900], zoom: 0.08, note: 'wide map — the boxes reach the far east', draw(lt, d, t) {
+      easternMap();
+      factoryBox(880, 700, 1);
+      factoryBox(900, 750, 1);
+      factoryBox(880, 800, 1);
+      if (lt > ur) K.slip('BEYOND THE URALS', 540, 1490, eob(seg(lt, ur, ur + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + ur, 'pop'); }
+
+  // 61 · New tanks rolled off the lines — the T-34.
+  { const st = cut_(60), t34 = Wd('t-34', 60) - st;
+    add({ id: 'S61', at: st, cam: [620, 600], zoom: 0.14, note: 'crimson T-34s roll out around Moscow', draw(lt, d, t) {
+      easternMap();
+      tank(700, 720, 0.6, 1, P.crimson, '#7E2420');
+      tank(750, 760, 0.6, -1, P.crimson, '#7E2420');
+      tank(700, 810, 0.6, 1, P.crimson, '#7E2420');
+      if (lt > t34) K.slip('THE T-34', 540, 1490, eob(seg(lt, t34, t34 + 0.3)), -0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + t34, 'pop'); }
+
+  // 62 · Fast, tough, and better than anything the Germans had.
+  { const st = cut_(61), fa3 = Wd('fast', 61) - st;
+    add({ id: 'S62', at: st, cam: [620, 600], zoom: 0.14, note: 'the T-34s nudge forward, fast and tough', draw(lt, d, t) {
+      easternMap();
+      const n = Math.sin(t * 3) * 10;
+      tank(700 + n, 720, 0.6, 1, P.crimson, '#7E2420');
+      tank(750 - n, 760, 0.6, -1, P.crimson, '#7E2420');
+      tank(700 + n, 810, 0.6, 1, P.crimson, '#7E2420');
+      if (lt > fa3) K.slip('FAST. TOUGH. BETTER.', 540, 1490, eob(seg(lt, fa3, fa3 + 0.3)), 0.02, 38);
+    } });
+    cue(st, 'whoosh'); cue(st + fa3, 'pop'); }
+
+  // 63 · One thousand of them were ready to defend the capital.
+  { const st = cut_(62), th2 = Wd('thousand', 62) - st;
+    add({ id: 'S63', at: st, cam: [620, 600], zoom: 0.14, note: 'five T-34s stand ready around Moscow', draw(lt, d, t) {
+      easternMap();
+      tank(700, 720, 0.6, 1, P.crimson, '#7E2420');
+      tank(760, 760, 0.6, -1, P.crimson, '#7E2420');
+      tank(700, 810, 0.6, 1, P.crimson, '#7E2420');
+      tank(760, 840, 0.6, -1, P.crimson, '#7E2420');
+      tank(660, 760, 0.6, 1, P.crimson, '#7E2420');
+      if (lt > th2) K.slip('1,000 T-34s READY', 540, 1490, eob(seg(lt, th2, th2 + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + th2, 'pop'); }
+
+  // 64 · A million Soviet troops gathered around Moscow.
+  { const st = cut_(63), mi5 = Wd('million', 63) - st;
+    add({ id: 'S64', at: st, cam: [620, 600], zoom: 0.14, note: 'Soviet soldiers gather west of Moscow', draw(lt, d, t) {
+      easternMap();
+      K.figure({ x: 500, y: 700, h: 170, role: 'worker', dir: 1 });
+      K.figure({ x: 540, y: 780, h: 170, role: 'worker', dir: 1 });
+      K.figure({ x: 480, y: 650, h: 170, role: 'worker', dir: 1 });
+      K.figure({ x: 560, y: 820, h: 170, role: 'worker', dir: 1 });
+      if (lt > mi5) K.slip('A MILLION TROOPS', 540, 1490, eob(seg(lt, mi5, mi5 + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + mi5, 'pop'); }
+
+  // 65 · The city itself became a fortress.
+  { const st = cut_(64), fo = Wd('fortress', 64) - st;
+    add({ id: 'S65', at: st, cam: [620, 600], zoom: 0.14, note: 'defence arcs and soldiers — a fortress', draw(lt, d, t) {
+      easternMap();
+      defRing(620, 600, 70, 1);
+      defRing(620, 600, 110, 1);
+      K.figure({ x: 500, y: 700, h: 170, role: 'worker', dir: 1 });
+      K.figure({ x: 540, y: 780, h: 170, role: 'worker', dir: 1 });
+      if (lt > fo) K.slip('A FORTRESS', 540, 1490, eob(seg(lt, fo, fo + 0.3)), -0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + fo, 'thud'); }
+
+  // 66 · Streets barricaded, buildings turned into strongpoints.
+  { const st = cut_(65), ba3 = Wd('barricaded', 65) - st;
+    add({ id: 'S66', at: st, cam: [620, 600], zoom: 0.16, note: 'ruins rise at Moscow — barricades', draw(lt, d, t) {
+      easternMap();
+      ruins(620, 660, 0.6);
+      if (lt > ba3) K.slip('BARRICADES', 540, 1490, eob(seg(lt, ba3, ba3 + 0.3)), 0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + ba3, 'thud'); }
+
+  // 67 · And still the Germans came, closer every week.
+  { const st = cut_(66), cl = Wd('closer', 66) - st;
+    add({ id: 'S67', at: st, cam: [620, 600], zoom: 0.14, note: 'dark tanks approach Moscow again', draw(lt, d, t) {
+      easternMap();
+      const n = Math.sin(t * 2) * 8;
+      tank(480 + n, 680, 0.7, 1);
+      tank(520 + n, 720, 0.7, 1);
+      if (lt > cl) K.slip('CLOSER EVERY WEEK', 540, 1490, eob(seg(lt, cl, cl + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + cl, 'pop'); }
+
+  // 68 · In October, Hitler gave the order: take Moscow before winter.
+  { const st = cut_(67), oc = Wd('october', 67) - st;
+    add({ id: 'S68', at: st, cam: [540, 900], zoom: 0.08, note: 'OCT 1941 ribbon — the order to take Moscow', draw(lt, d, t) {
+      easternMap();
+      K.ribbon('OCT 1941', 540, 340, eob(seg(lt, 0.1, 0.4)), 85);
+      if (lt > oc) K.slip('TAKE MOSCOW BEFORE WINTER', 540, 1490, eob(seg(lt, oc, oc + 0.3)), 0.02, 36);
+    } });
+    cue(st, 'whoosh'); cue(st + oc, 'pop'); }
+
+  // 69 · The operation had a name: Typhoon.
+  { const st = cut_(68), ty = Wd('typhoon', 68) - st;
+    add({ id: 'S69', at: st, cam: [540, 900], zoom: 0.08, note: 'the name stamps in — Typhoon', draw(lt, d, t) {
+      easternMap();
+      if (lt > ty) K.slip('TYPHOON', 540, 1490, eob(seg(lt, ty, ty + 0.3)), -0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + ty, 'thud'); }
+
+  // 70 · On the second of October, nineteen forty-one, Typhoon began.
+  { const st = cut_(69), se = Wd('second', 69) - st;
+    add({ id: 'S70', at: st, cam: [540, 900], zoom: 0.08, note: 'OCT 2, 1941 ribbon — Typhoon begins', draw(lt, d, t) {
+      easternMap();
+      K.ribbon('OCT 2, 1941', 540, 340, eob(seg(lt, 0.1, 0.4)), 85);
+      if (lt > se) K.slip('TYPHOON BEGINS', 540, 1490, eob(seg(lt, se, se + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + se, 'pop'); }
+
+  // ── ACT 4 · TYPHOON, MUD, WINTER (lines 71–110) ──
+
+  // 71 · One million men, seventeen hundred tanks, aimed at the capital.
+  { const st = cut_(70), mi6 = Wd('million', 70) - st;
+    add({ id: 'S71', at: st, cam: [540, 700], zoom: 0.13, note: 'the Typhoon arrow drives on Moscow, tanks massing', draw(lt, d, t) {
+      easternMap();
+      route(TYPHOON, eio(clamp(lt / (d * 0.7))), P.ink);
+      tank(480, 680, 0.7, 1);
+      tank(530, 720, 0.7, 1);
+      tank(580, 760, 0.7, 1);
+      tank(500, 780, 0.7, 1);
+      if (lt > mi6) K.slip('1 MILLION MEN. 1,700 TANKS.', 540, 1490, eob(seg(lt, mi6, mi6 + 0.3)), -0.02, 36);
+    } });
+    cue(st, 'whoosh'); cue(st, 'slide', { dur: 1.6, gain: 0.7 }); cue(st + mi6, 'pop'); }
+
+  // 72 · The first assault was devastating.
+  { const st = cut_(71), de3 = Wd('devastating', 71) - st;
+    add({ id: 'S72', at: st, cam: [540, 700], zoom: 0.13, note: 'bursts around Bryansk and Vyazma', draw(lt, d, t) {
+      easternMap();
+      burst(580, 790, 26 + 10 * Math.sin(t * 3));
+      burst(540, 700, 22 + 8 * Math.sin(t * 3 + 1));
+      if (lt > de3) K.slip('DEVASTATING', 540, 1490, eob(seg(lt, de3, de3 + 0.3)), 0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + 0.3, 'thud'); cue(st + de3, 'pop'); }
+
+  // 73 · At Bryansk and Vyazma, the Germans encircled whole Soviet armies.
+  { const st = cut_(72), br2 = Wd('bryansk', 72) - st;
+    add({ id: 'S73', at: st, cam: [580, 790], zoom: 0.13, note: 'the great ring closes around Bryansk and Vyazma', draw(lt, d, t) {
+      easternMap();
+      ring(580, 790, 90, eio(clamp(lt / (d * 0.8))));
+      if (lt > br2) K.slip('BRYANSK AND VYAZMA', 540, 1490, eob(seg(lt, br2, br2 + 0.3)), -0.02, 40);
+    } });
+    cue(st, 'whoosh'); cue(st + br2, 'thud'); }
+
+  // 74 · More than six hundred thousand soldiers were captured.
+  { const st = cut_(73), sx3 = Wd('six', 73) - st;
+    add({ id: 'S74', at: st, cam: [580, 790], zoom: 0.13, note: 'the ring holds — six hundred thousand captured', draw(lt, d, t) {
+      easternMap();
+      ring(580, 790, 90, 1);
+      if (lt > sx3) K.slip('600,000 CAPTURED', 540, 1490, eob(seg(lt, sx3, sx3 + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + sx3, 'thud'); }
+
+  // 75 · The road to Moscow seemed open at last.
+  { const st = cut_(74), op = Wd('open', 74) - st;
+    add({ id: 'S75', at: st, cam: [620, 600], zoom: 0.14, note: 'the Typhoon arrow runs clear to Moscow', draw(lt, d, t) {
+      easternMap();
+      route(TYPHOON, 1, P.ink);
+      if (lt > op) K.slip('THE ROAD SEEMED OPEN', 540, 1490, eob(seg(lt, op, op + 0.3)), -0.02, 38);
+    } });
+    cue(st, 'whoosh'); cue(st + op, 'pop'); }
+
+  // 76 · Ten days later, German units were ninety miles from the capital.
+  { const st = cut_(75), ni = Wd('ninety', 75) - st;
+    add({ id: 'S76', at: st, cam: [620, 600], zoom: 0.14, note: 'a dark tank ninety miles out from Moscow', draw(lt, d, t) {
+      easternMap();
+      tank(520, 640, 0.7, 1);
+      if (lt > ni) K.slip('90 MILES FROM MOSCOW', 540, 1490, eob(seg(lt, ni, ni + 0.3)), 0.02, 40);
+    } });
+    cue(st, 'whoosh'); cue(st + ni, 'pop'); }
+
+  // 77 · Ninety miles. A few days' drive.
+  { const st = cut_(76), ni2 = Wd('ninety', 76) - st;
+    add({ id: 'S77', at: st, cam: [620, 600], zoom: 0.14, note: 'ninety miles — so close', draw(lt, d, t) {
+      easternMap();
+      tank(520, 640, 0.7, 1);
+      if (lt > ni2) K.slip('NINETY MILES', 540, 1490, eob(seg(lt, ni2, ni2 + 0.3)), -0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + ni2, 'pop'); }
+
+  // 78 · But then, the sky opened — and the rain came down.
+  { const st = cut_(77), ra = Wd('rain', 77) - st;
+    add({ id: 'S78', at: st, cam: [540, 900], zoom: 0.08, note: 'rain streaks fall across the whole map', draw(lt, d, t) {
+      easternMap();
+      rain(t);
+      if (lt > ra) K.slip('THE RAIN CAME DOWN', 540, 1490, eob(seg(lt, ra, ra + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + ra, 'pop'); }
+
+  // 79 · Not the enemy the Germans had planned for.
+  { const st = cut_(78), en = Wd('enemy', 78) - st;
+    add({ id: 'S79', at: st, cam: [540, 900], zoom: 0.08, note: 'rain keeps falling — the unplanned enemy', draw(lt, d, t) {
+      easternMap();
+      rain(t);
+      if (lt > en) K.slip('NOT THE PLANNED ENEMY', 540, 1490, eob(seg(lt, en, en + 0.3)), -0.02, 38);
+    } });
+    cue(st, 'whoosh'); cue(st + en, 'pop'); }
+
+  // 80 · Rain, and mud.
+  { const st = cut_(79), mu = Wd('mud', 79) - st;
+    add({ id: 'S80', at: st, cam: [540, 900], zoom: 0.08, note: 'a brown mud wash creeps over the map', draw(lt, d, t) {
+      easternMap();
+      rain(t);
+      mud(0.15 + 0.05 * Math.sin(t));
+      if (lt > mu) K.slip('RAIN. AND MUD.', 540, 1490, eob(seg(lt, mu, mu + 0.3)), 0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + mu, 'pop'); }
+
+  // 81 · The autumn rains turned the roads into rivers of mud.
+  { const st = cut_(80), ri = Wd('rivers', 80) - st;
+    add({ id: 'S81', at: st, cam: [540, 900], zoom: 0.08, note: 'the mud wash deepens over the roads', draw(lt, d, t) {
+      easternMap();
+      rain(t);
+      mud(0.25);
+      if (lt > ri) K.slip('RIVERS OF MUD', 540, 1490, eob(seg(lt, ri, ri + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + ri, 'pop'); }
+
+  // 82 · The Russians call it Rasputitsa — the quagmire season.
+  { const st = cut_(81), ra2 = Wd('rasputitsa', 81) - st;
+    add({ id: 'S82', at: st, cam: [540, 900], zoom: 0.08, note: 'the word stamps in over the mud', draw(lt, d, t) {
+      easternMap();
+      mud(0.25);
+      if (lt > ra2) K.slip('RASPUTITSA', 540, 1490, eob(seg(lt, ra2, ra2 + 0.3)), 0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + ra2, 'thud'); }
+
+  // 83 · Tanks sank to their axles. Trucks drowned in the mud.
+  { const st = cut_(82), ax = Wd('axles', 82) - st;
+    add({ id: 'S83', at: st, cam: [540, 700], zoom: 0.13, note: 'two dark tanks sunk low in the mud', draw(lt, d, t) {
+      easternMap();
+      mud(0.25);
+      tank(500, 795, 0.7, 1);
+      tank(560, 835, 0.7, 1);
+      ctx.save(); ctx.globalAlpha = 0.5; ell(500, 800, 90, 22, P.sepia); ell(560, 840, 90, 22, P.sepia); ctx.restore();
+      if (lt > ax) K.slip('SANK TO THEIR AXLES', 540, 1490, eob(seg(lt, ax, ax + 0.3)), -0.02, 40);
+    } });
+    cue(st, 'whoosh'); cue(st + ax, 'thud'); }
+
+  // 84 · Horses died in harness, pulling guns that would not move.
+  { const st = cut_(83), ha2 = Wd('harness', 83) - st;
+    add({ id: 'S84', at: st, cam: [540, 700], zoom: 0.13, note: 'mud everywhere, nothing moves', draw(lt, d, t) {
+      easternMap();
+      mud(0.25);
+      tank(500, 795, 0.7, 1);
+      if (lt > ha2) K.slip('GUNS THAT WOULD NOT MOVE', 540, 1490, eob(seg(lt, ha2, ha2 + 0.3)), 0.02, 36);
+    } });
+    cue(st, 'whoosh'); cue(st + ha2, 'pop'); }
+
+  // 85 · The advance slowed to a crawl.
+  { const st = cut_(84), cr2 = Wd('crawl', 84) - st;
+    add({ id: 'S85', at: st, cam: [540, 900], zoom: 0.08, note: 'the arrows fade in the mud', draw(lt, d, t) {
+      easternMap();
+      mud(0.25);
+      ctx.save(); ctx.globalAlpha = 0.4; route(ARROW_C, 1, P.ink); ctx.restore();
+      if (lt > cr2) K.slip('SLOWED TO A CRAWL', 540, 1490, eob(seg(lt, cr2, cr2 + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + cr2, 'pop'); }
+
+  // 86 · Men pushed, pulled, and cursed — and gained a mile a day.
+  { const st = cut_(85), mi7 = Wd('mile', 85) - st;
+    add({ id: 'S86', at: st, cam: [540, 900], zoom: 0.08, note: 'mud, and a mile a day', draw(lt, d, t) {
+      easternMap();
+      mud(0.25);
+      if (lt > mi7) K.slip('A MILE A DAY', 540, 1490, eob(seg(lt, mi7, mi7 + 0.3)), 0.02, 48);
+    } });
+    cue(st, 'whoosh'); cue(st + mi7, 'pop'); }
+
+  // 87 · The panzers that had raced across Russia now crawled.
+  { const st = cut_(86), cr3 = Wd('crawled', 86) - st;
+    add({ id: 'S87', at: st, cam: [540, 900], zoom: 0.08, note: 'one dark tank barely nudges in the mud', draw(lt, d, t) {
+      easternMap();
+      mud(0.25);
+      tank(520 + Math.sin(t * 1.5) * 3, 720, 0.7, 1);
+      if (lt > cr3) K.slip('NOW THEY CRAWLED', 540, 1490, eob(seg(lt, cr3, cr3 + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + cr3, 'pop'); }
+
+  // 88 · And ahead of them, the Soviet defenses grew stronger.
+  { const st = cut_(87), st2 = Wd('stronger', 87) - st;
+    add({ id: 'S88', at: st, cam: [620, 600], zoom: 0.14, note: 'defence arcs grow around Moscow', draw(lt, d, t) {
+      easternMap();
+      const p = eio(clamp(lt / (d * 0.7)));
+      defRing(620, 600, 70, p);
+      defRing(620, 600, 110, p);
+      if (lt > st2) K.slip('DEFENSES GREW STRONGER', 540, 1490, eob(seg(lt, st2, st2 + 0.3)), 0.02, 36);
+    } });
+    cue(st, 'whoosh'); cue(st + st2, 'pop'); }
+
+  // 89 · Every day of mud was a day Moscow used to prepare.
+  { const st = cut_(88), pr3 = Wd('prepare', 88) - st;
+    add({ id: 'S89', at: st, cam: [620, 600], zoom: 0.14, note: 'defence arcs and soldiers — Moscow prepares', draw(lt, d, t) {
+      easternMap();
+      defRing(620, 600, 70, 1);
+      defRing(620, 600, 110, 1);
+      K.figure({ x: 500, y: 700, h: 170, role: 'worker', dir: 1 });
+      K.figure({ x: 540, y: 780, h: 170, role: 'worker', dir: 1 });
+      if (lt > pr3) K.slip('MOSCOW PREPARED', 540, 1490, eob(seg(lt, pr3, pr3 + 0.3)), -0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + pr3, 'pop'); }
+
+  // 90 · By mid-November, the ground finally froze.
+  { const st = cut_(89), fr2 = Wd('froze', 89) - st;
+    add({ id: 'S90', at: st, cam: [540, 900], zoom: 0.08, note: 'a pale frost wash replaces the mud, NOV 1941 ribbon', draw(lt, d, t) {
+      easternMap();
+      frost(0.15);
+      K.ribbon('NOV 1941', 540, 340, eob(seg(lt, 0.1, 0.4)), 85);
+      if (lt > fr2) K.slip('THE GROUND FROZE', 540, 1490, eob(seg(lt, fr2, fr2 + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st + fr2, 'pop'); }
+
+  // 91 · The mud turned to iron, and the tanks could move again.
+  { const st = cut_(90), ir = Wd('iron', 90) - st;
+    add({ id: 'S91', at: st, cam: [540, 900], zoom: 0.08, note: 'frost ground, dark tanks nudge forward again', draw(lt, d, t) {
+      easternMap();
+      frost(0.15);
+      const n = Math.sin(t * 2) * 8;
+      tank(500 + n, 700, 0.7, 1);
+      tank(550 + n, 740, 0.7, 1);
+      if (lt > ir) K.slip('MUD TURNED TO IRON', 540, 1490, eob(seg(lt, ir, ir + 0.3)), -0.02, 40);
+    } });
+    cue(st, 'whoosh'); cue(st + ir, 'pop'); }
+
+  // 92 · The Germans launched one last attempt to encircle Moscow.
+  { const st = cut_(91), at = Wd('attempt', 91) - st;
+    add({ id: 'S92', at: st, cam: [620, 600], zoom: 0.14, note: 'two dark pincers reach for Moscow', draw(lt, d, t) {
+      easternMap();
+      frost(0.12);
+      const p = eio(clamp(lt / (d * 0.7)));
+      route(PINCER_N, p, P.ink);
+      route(PINCER_S, p, P.ink);
+      if (lt > at) K.slip('ONE LAST ATTEMPT', 540, 1490, eob(seg(lt, at, at + 0.3)), 0.02, 44);
+    } });
+    cue(st, 'whoosh'); cue(st, 'slide', { dur: 1.6, gain: 0.7 }); cue(st + at, 'pop'); }
