@@ -100,7 +100,7 @@ function franceMap(forts = true) {
   cut(P_poly(FRANCE), P.land, { shadow: 0.7, edge: 5 });
   K.label('FRANCE', 500, 1180, 40);
   cut(P_poly(BELGIUM), P.land, { shadow: 0.7, edge: 5 });
-  K.label('BELGIUM', 530, 615, 32);
+  K.label('BELGIUM', 435, 592, 28);
   // the River Meuse, running past Sedan
   line([[720, 700], [690, 770], [700, 860], [670, 950]], P.seaDark, 12);
   // the Ardennes forest, in the south of Belgium
@@ -109,7 +109,7 @@ function franceMap(forts = true) {
   K.label('ARDENNES', 610, 585, 30);
   // Sedan, on the Meuse at the edge of the forest
   circle(690, 770, 14, P.crimson);
-  K.slip('SEDAN', 810, 830, 0.9, 0.03, 30);
+  K.slip('SEDAN', 600, 920, 0.85, 0.03, 28);
   // Paris
   circle(470, 1060, 12, P.ink);
   K.label('PARIS', 470, 1010, 30);
