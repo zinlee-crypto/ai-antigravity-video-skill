@@ -32,3 +32,4 @@ and `bash scripts/selftest.sh` (prints "SELFTEST PASSED"). Start a session and p
 **Licenses:** the code, stories, drawings and sound are original and free to use in your videos. Inter font: SIL Open Font
 License 1.1. Installed on first use: Kokoro-82M (Apache-2.0) via kokoro-onnx (MIT), faster-whisper + Whisper small.en (MIT),
 numpy, scipy.
+ 
