@@ -24,7 +24,7 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 360
     steps:
       - name: Ambil repo ini
         uses: actions/checkout@v4
