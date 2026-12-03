@@ -33,3 +33,4 @@ and `bash scripts/selftest.sh` (prints "SELFTEST PASSED"). Start a session and p
 License 1.1. Installed on first use: Kokoro-82M (Apache-2.0) via kokoro-onnx (MIT), faster-whisper + Whisper small.en (MIT),
 numpy, scipy.
  
+
