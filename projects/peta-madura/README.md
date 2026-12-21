@@ -50,3 +50,11 @@ visual dari kelompok provinsi sekarang, bukan batas persis 1949.
 - 17 Agustus 1950 RIS berakhir, Indonesia kembali negara kesatuan.
 
 Naskah final: `naskah-final.txt`. Judul/deskripsi: `paket-judul-deskripsi.txt`.
+## Catatan QA render #1 (21 Des 2026)
+Run #1 Success, 91,2 dtk, tapi contact sheet menunjukkan kata raksasa/
+label/CTA terpotong tepi dan bertumpuk di adegan 1/2/4/7. Perbaikan:
+auto-fit semua teks ke lebar aman 92% frame, label adegan lebar 44-56px
+layar final (tanpa faktor skala kamera), kamera adegan lebar lebih rapat
++ ystretch 1,7 agar peta mengisi frame, ring penanda Madura, TTS rate
++12% + target 80,5 dtk (atempo clamp maks 1,25). Perlu re-render GitHub
+untuk verifikasi visual + durasi final.

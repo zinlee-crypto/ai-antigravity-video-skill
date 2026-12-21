@@ -20,8 +20,11 @@ AUDIO = BASE / "audio"
 W, H, FPS = 1080, 1920, 24
 FONT_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 VOICE = os.environ.get("TTS_VOICE", "id-ID-ArdiNeural")
-RATE = os.environ.get("TTS_RATE", "+0%")
-TARGET = 82.0
+# Render #1: rate +0% + atempo mentok 1,18 -> 91,2 dtk (target Febry ~80).
+# Rate +12% memangkas narasi mentah ~104,5 -> ~93 dtk; atempo ~1,20
+# (clamp maks 1,25) lalu mendarat di TARGET 80,5 dtk.
+RATE = os.environ.get("TTS_RATE", "+12%")
+TARGET = 80.5
 PAUSE, TAIL = 0.28, 1.0
 
 DATA = {
@@ -37,16 +40,21 @@ SCENES = [
     dict(hl="madura", cam=(113.4, -7.05, 7.5), giant=("MADURA", "NEGARA?!"),
          labels=[("PULAU MADURA", 113.4, -6.55, 44)],
          text="Tahu nggak? Pulau ini dulu pernah jadi negara sendiri. Bukan provinsi, bukan kabupaten. Namanya Negara Madura."),
-    dict(hl="konteks", cam=(118.0, -2.6, 54), title="BELANDA DATANG LAGI",
-         labels=[("INDONESIA", 113.0, -1.2, 52), ("MADURA", 113.4, -8.6, 40)],
+    # Adegan lebar: kamera lebih rapat + ystretch (crop vertikal lebih pendek
+    # lalu direntangkan ke 9:16) agar peta mengisi frame, bukan pita kecil
+    # di tengah ruang teal. Ukuran label = px layar final (tanpa faktor skala).
+    dict(hl="konteks", cam=(111.0, -2.8, 38), ystretch=1.7,
+         title="BELANDA DATANG LAGI", marker=(113.4, -7.05, (250, 204, 21)),
+         labels=[("INDONESIA", 107.5, 0.6, 54), ("MADURA", 113.4, -6.1, 44)],
          text="Setelah Indonesia merdeka, Belanda datang lagi pengin berkuasa. Salah satu strateginya, mecah wilayah Republik jadi negara-negara bagian bentukan Belanda, biar Indonesia lemah dan gampang diatur."),
     dict(hl="madura", cam=(113.4, -7.05, 6.5), title="23 JANUARI 1948",
          labels=[("PAMEKASAN", 113.48, -7.16, 40), ("IBU KOTA ADMINISTRATIF", 113.48, -7.62, 30)],
          stats=[("1948", "PLEBISIT"), ("90,82%", "DIKLAIM SETUJU")],
          text="Tanggal dua puluh tiga Januari 1948, digelar plebisit yang banyak dipersoalkan, di bawah tekanan dan intimidasi Belanda. Hasilnya diklaim sembilan puluh koma delapan dua persen setuju. Sebulan kemudian Belanda mengakui berdirinya Negara Madura, dipimpin Wali Negara Tjakraningrat, dengan ibu kota administratif di Pamekasan."),
-    dict(hl="federasi", cam=(117.0, -3.0, 50), title="REPUBLIK INDONESIA SERIKAT",
-         labels=[("PASUNDAN", 107.6, -6.9, 38), ("JAWA TIMUR", 112.2, -8.15, 38),
-                 ("MADURA", 113.4, -6.35, 40), ("INDONESIA TIMUR", 122.0, -4.6, 40)],
+    dict(hl="federasi", cam=(116.0, -3.0, 44), ystretch=1.7,
+         title="REPUBLIK INDONESIA SERIKAT", marker=(113.4, -7.05, (239, 68, 68)),
+         labels=[("PASUNDAN", 105.8, -7.6, 44), ("JAWA TIMUR", 112.5, -8.7, 44),
+                 ("MADURA", 113.4, -5.95, 44), ("INDONESIA TIMUR", 121.5, -3.2, 46)],
          text="Akhir 1949, setelah penyerahan kedaulatan tanggal dua puluh tujuh Desember, lahir Republik Indonesia Serikat. Madura jadi salah satu negara bagiannya, bareng Pasundan, Jawa Timur, Indonesia Timur, dan lainnya. Jadi ini bukan negara merdeka penuh, tapi negara bagian dalam federasi."),
     dict(hl="penolakan", cam=(113.4, -7.05, 6.5), title="15 FEBRUARI 1950",
          labels=[("PAMEKASAN", 113.48, -7.16, 42), ("RAKYAT MENOLAK!", 113.4, -6.45, 46)],
@@ -54,8 +62,9 @@ SCENES = [
     dict(hl="bubar", cam=(112.6, -6.9, 15), title="9 MARET 1950",
          labels=[("MADURA", 113.4, -6.5, 46), ("BALIK KE REPUBLIK", 112.4, -8.3, 42)],
          text="Tekanannya nggak berhenti. Akhirnya tanggal sembilan Maret 1950, Negara Madura resmi dibubarkan, dan wilayahnya gabung lagi ke Republik Indonesia."),
-    dict(hl="ending", cam=(118.0, -2.6, 54), title="17 AGUSTUS 1950",
-         labels=[("NEGARA KESATUAN", 117.5, -0.6, 52)],
+    dict(hl="ending", cam=(117.5, -2.8, 46), ystretch=1.7,
+         title="17 AGUSTUS 1950",
+         labels=[("NEGARA KESATUAN", 117.5, 0.4, 56)],
          cta="Kalau Indonesia tetap federal, bakal gimana?",
          text="Beberapa bulan kemudian, tujuh belas Agustus 1950, Republik Indonesia Serikat berakhir dan Indonesia resmi jadi negara kesatuan lagi, sampai hari ini. Menurut lo, kalau Indonesia tetap federal, bakal gimana? Tulis di komentar!"),
 ]
@@ -219,6 +228,14 @@ def make_canvas(hl):
 # ---------- audio (edge-tts di runner) ----------
 def ensure_audio():
     AUDIO.mkdir(parents=True, exist_ok=True)
+    # Cache segmen hanya sah untuk voice+rate yang sama; ganti rate harus
+    # memaksa TTS ulang, bukan memakai mp3 lama diam-diam.
+    marker = AUDIO / "tts-params.txt"
+    params = f"{VOICE}|{RATE}"
+    if marker.exists() and marker.read_text().strip() != params:
+        for old in AUDIO.glob("seg*.mp3"):
+            old.unlink()
+    marker.write_text(params)
     for i, sc in enumerate(SCENES, 1):
         out = AUDIO / f"seg{i}.mp3"
         if out.exists() and out.stat().st_size > 1000:
@@ -245,7 +262,7 @@ def durations():
 
 ensure_audio()
 RAW = durations()
-ATEMPO = max(0.92, min(1.18, sum(RAW) / (TARGET - PAUSE * (len(SCENES) - 1) - TAIL)))
+ATEMPO = max(0.95, min(1.25, sum(RAW) / (TARGET - PAUSE * (len(SCENES) - 1) - TAIL)))
 SEG = [d / ATEMPO for d in RAW]
 SCENE_DUR = [d + PAUSE for d in SEG]; SCENE_DUR[-1] = SEG[-1] + TAIL
 STARTS = np.cumsum([0] + SCENE_DUR[:-1]).tolist()
@@ -307,22 +324,51 @@ def font(sz):
 def text_out(d, xy, s, f, fill=(255, 255, 255), ow=6):
     d.text(xy, s, font=f, fill=fill, anchor="mm", stroke_width=ow,
            stroke_fill=(10, 10, 12))
+
+SAFE_W = W * 0.92  # lebar aman teks: margin 4% tiap tepi, tidak menyentuh pinggir
+def fit_font(d, s, start, max_w=SAFE_W, min_sz=26):
+    """Font terbesar <= start yang lebarnya (termasuk stroke) muat di max_w."""
+    sz = int(start)
+    while sz > min_sz and d.textlength(s, font=font(sz)) > max_w:
+        sz -= 4
+    return font(sz), sz
+def text_fit(d, xy, s, start, max_w=SAFE_W, fill=(255, 255, 255), ow=6):
+    f, sz = fit_font(d, s, start, max_w)
+    text_out(d, xy, s, f, fill=fill, ow=ow)
+    return sz
+def wrap_fit(d, s, start, max_w=SAFE_W):
+    """Bungkus teks jadi baris-baris yang muat max_w pada ukuran start;
+    bila satu kata saja masih kepanjangan, auto-fit saat menggambar."""
+    lines, cur = [], ""
+    for w in s.split():
+        trial = f"{cur} {w}".strip()
+        if cur and d.textlength(trial, font=font(start)) > max_w:
+            lines.append(cur); cur = w
+        else:
+            cur = trial
+    if cur:
+        lines.append(cur)
+    return lines
 def ease(f):
     return f * f * (3 - 2 * f)
 
 def cam_at(i, ts):
     lon, lat, wid = SCENES[i]["cam"]
+    yst = SCENES[i].get("ystretch", 1.0)
     wid *= 1.06 - 0.10 * min(1.0, ts / max(1.0, SCENE_DUR[i]))
     if i > 0 and ts < 0.85:
         plon, plat, pwid = SCENES[i - 1]["cam"]
+        pyst = SCENES[i - 1].get("ystretch", 1.0)
         f = ease(ts / 0.85)
         lon = plon + (lon - plon) * f; lat = plat + (lat - plat) * f
-        wid = pwid + (wid - pwid) * f
-    return lon, lat, wid
+        wid = pwid + (wid - pwid) * f; yst = pyst + (yst - pyst) * f
+    return lon, lat, wid, yst
 
 def crop_map(canvas, cam):
-    lon, lat, wid = cam
-    cw = wid * S; ch = cw * H / W
+    lon, lat, wid, yst = cam
+    # yst > 1: crop vertikal lebih pendek dari rasio 9:16 lalu direntangkan
+    # saat resize, peta lebar (Indonesia) mengisi tinggi frame lebih baik.
+    cw = wid * S; ch = cw * H / W / yst
     cx, cy = proj(lon, lat)
     box = (int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))
     bg = Image.new("RGB", (box[2] - box[0], box[3] - box[1]), (16, 120, 150))
@@ -381,27 +427,38 @@ def render():
             frame = Image.blend(prev, frame, ease(ts / 0.5))
         d = ImageDraw.Draw(frame)
         if sc.get("title"):
-            f = font(58); tw = d.textlength(sc["title"], font=f)
+            f, _ = fit_font(d, sc["title"], 58, max_w=W * 0.86)
+            tw = d.textlength(sc["title"], font=f)
             d.rounded_rectangle([(W - tw) / 2 - 34, 96, (W + tw) / 2 + 34, 192],
                                 28, fill=(8, 47, 73))
             text_out(d, (W / 2, 146), sc["title"], f, ow=3)
         if sc.get("giant"):
             pop = 1 + 0.25 * max(0.0, 1 - ts * 2.2)
-            text_out(d, (W / 2, 1150), sc["giant"][0], font(250 * pop), ow=16)
-            text_out(d, (W / 2, 1420), sc["giant"][1], font(250 * pop),
+            # auto-fit: kata raksasa utuh di lebar aman, pop tidak memotong tepi
+            text_fit(d, (W / 2, 1150), sc["giant"][0], 250 * pop, ow=16)
+            text_fit(d, (W / 2, 1420), sc["giant"][1], 250 * pop,
                      fill=(250, 204, 21), ow=16)
+        if sc.get("marker") and ts >= 0.9:
+            mlon, mlat, mcol = sc["marker"]
+            mx, my = to_screen(mlon, mlat, box)
+            r = 44 + 8 * math.sin(ts * 2 * math.pi / 1.1)
+            d.ellipse([mx - r, my - r, mx + r, my + r], outline=mcol, width=7)
         labels = sc.get("labels", [])
         for li, (txt, lon, lat, sz) in enumerate(labels):
-            appear = 0.35 + li * (SEG[i] * 0.7 / max(1, len(labels)))
+            # label muncul setelah transisi kamera 0,85 dtk selesai agar
+            # posisinya stabil; ukuran = px layar final, auto-fit + clamp tepi
+            appear = (0.35 if i == 0 else 0.95) + li * (SEG[i] * 0.55 / max(1, len(labels)))
             if ts < appear:
                 continue
             x, y = to_screen(lon, lat, box)
             if not (-80 < x < W + 80 and 220 < y < 1560):
                 continue
             grow = min(1.0, (ts - appear) * 5)
-            # label di peta lebar diperbesar agar terbaca di layar HP
-            scale = max(1.0, sc["cam"][2] / 14.0)
-            text_out(d, (x, y), txt, font(sz * scale * (0.6 + 0.4 * grow)), ow=6)
+            f, _ = fit_font(d, txt, sz * (0.6 + 0.4 * grow))
+            tw = d.textlength(txt, font=f)
+            x = min(max(x, tw / 2 + 24), W - tw / 2 - 24)
+            y = min(max(y, 250), 1500)
+            text_out(d, (x, y), txt, f, ow=6)
         if sc.get("stats"):
             for si, (big, small) in enumerate(sc["stats"]):
                 if ts < 1.2 + si * 1.6:
@@ -409,18 +466,18 @@ def render():
                 cx = W * (0.27 + 0.46 * si); cy = 1420; r = 148
                 d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(8, 47, 73),
                           outline=(250, 204, 21), width=8)
-                text_out(d, (cx, cy - 34), big, font(84), fill=(250, 204, 21), ow=4)
-                text_out(d, (cx, cy + 52), small, font(32), ow=3)
+                text_fit(d, (cx, cy - 34), big, 84, max_w=2 * r - 36,
+                         fill=(250, 204, 21), ow=4)
+                text_fit(d, (cx, cy + 52), small, 32, max_w=2 * r - 44, ow=3)
         if sc.get("cta") and ts > SEG[i] * 0.5:
-            words_cta = sc["cta"].split()
-            lines = [" ".join(words_cta[:4]), " ".join(words_cta[4:])]
+            lines = wrap_fit(d, sc["cta"], 64)
             for li, ln in enumerate(lines):
-                text_out(d, (W / 2, 1300 + li * 92), ln, font(70),
+                text_fit(d, (W / 2, 1280 + li * 88), ln, 64,
                          fill=(250, 204, 21), ow=9)
         w = word_at(i, ts)
         if w:
             sz = 118 if len(w) <= 7 else (96 if len(w) <= 10 else 76)
-            text_out(d, (W / 2, 1665), w, font(sz), ow=13)
+            text_fit(d, (W / 2, 1665), w, sz, ow=13)
         if fr in thumb_at:
             thumbs.append(frame.resize((270, 480)))
         proc.stdin.write(frame.tobytes())
