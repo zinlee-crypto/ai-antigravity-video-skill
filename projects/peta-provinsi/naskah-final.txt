@@ -1,0 +1,41 @@
+Dari 8 Jadi 38: Indonesia Makin Banyak Provinsi
+Naskah final 8 adegan, 173 kata. Suara edge-tts id-ID-GadisNeural tempo
+normal (rate +0%, atempo akhir maks 1,10). Estimasi: asumsi konservatif
+~2,0 kata/detik (patokan Madura Ardi 206 kata = 104,5 detik mentah)
+-> narasi mentah ~86 detik, atempo <=1,10 + jeda antaradegan + ekor
+-> total ~82 detik (rentang target 78-86 detik). Durasi diatur lewat
+naskah padat, BUKAN mempercepat suara (keputusan Febry 2026-12-21).
+
+Koreksi fakta dari draf Febry: tahun 1965 jumlah provinsi 25
+(data BPS dirangkum GoodStats), bukan 24 di akhir Orde Lama.
+Hitungan lanjutannya: Bengkulu 1967, Irian Barat ke-26 (1969),
+Timor Timur ke-27 (1976), Reformasi sampai 33 (2004),
+Kalimantan Utara ke-34 (2012), empat provinsi baru Papua 2022,
+Papua Barat Daya termuda (UU 29/2022, November 2022) = 38.
+
+1. HOOK (peta berkedip 8 warna <-> 38 warna, counter 8->38,
+   kata raksasa "8 → 38 / PROVINSI?!")
+Waktu merdeka, Indonesia cuma punya delapan provinsi. Sekarang? Tiga puluh delapan! Kok bisa nambah sebanyak itu? Peta kita berubah terus.
+
+2. 1945 (delapan grup warna, Papua abu-abu "belum termasuk", counter 8)
+Tahun 1945, PPKI menetapkan delapan provinsi: Sumatra, Jawa Barat, Jawa Tengah, Jawa Timur, Sunda Kecil, Kalimantan, Sulawesi, dan Maluku. Papua belum termasuk.
+
+3. 1950-1965 (provinsi modern beda warna, yang belum lahir gabung induk,
+   counter 8->25)
+Lalu pulau-pulau besar mulai dipecah. Sumatra terbelah, Aceh, Riau, Jambi juga lahir. Kalimantan jadi empat, Sunda Kecil jadi Bali, NTB, dan NTT. Tahun 1965, jumlahnya sudah dua puluh lima.
+
+4. 1967-1976 (Bengkulu, Irian Barat, Timor Timur menyala, counter 25->27)
+Bengkulu menyusul tahun 1967, Irian Barat resmi jadi provinsi ke-26 tahun 1969, lalu Timor Timur jadi yang ke-27 tahun 1976.
+
+5. 1999-2004 (Timor Timur abu-abu lepas, provinsi Reformasi menyala,
+   counter 27->33)
+Tahun 1999 Timor Timur lepas, jumlahnya turun. Tapi era Reformasi pemekaran ngebut: Maluku Utara, Banten, Gorontalo, Bangka Belitung, Kepulauan Riau, Papua Barat, Sulawesi Barat. Tahun 2004 totalnya tiga puluh tiga.
+
+6. 2012 (zoom Kalimantan, Kalimantan Utara kuning + ring, counter 33->34)
+Tahun 2012, Kalimantan Utara dimekarkan dari Kalimantan Timur, jadi provinsi ke-34.
+
+7. 2022 PAPUA (zoom Papua, enam blok warna pendekatan, counter 34->38)
+Terakhir, tahun 2022 Papua dimekarkan jadi enam provinsi. Papua Selatan, Papua Tengah, Papua Pegunungan, dan Papua Barat Daya yang termuda. Total Indonesia: tiga puluh delapan!
+
+8. ENDING (peta 38 warna, counter 38, CTA kuning)
+Dari delapan jadi tiga puluh delapan. Provinsi lo dulu gabung sama provinsi mana? Tulis di komentar!
