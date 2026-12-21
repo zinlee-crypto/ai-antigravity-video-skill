@@ -1,0 +1,48 @@
+name: Render Peta
+
+# Render video peta animasi bahasa Indonesia di GitHub Actions.
+# Hasil: artifact "video-hasil" (mp4 + contact sheet QA). Tidak ada upload YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Nama folder proyek di projects/"
+        required: true
+        default: "peta-madura"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg + font DejaVu
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+
+      - name: Install Python deps (PIL, numpy, edge-tts)
+        run: pip install --upgrade pillow numpy edge-tts
+
+      - name: Render video peta
+        run: python "projects/${{ inputs.project }}/build.py"
+
+      - name: Upload artifact video-hasil
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-hasil
+          path: |
+            projects/${{ inputs.project }}/out/*.mp4
+            projects/${{ inputs.project }}/out/contact-sheet-qa.png
+          if-no-files-found: error
+          retention-days: 14
