@@ -26,10 +26,10 @@ OUT = BASE / "out"
 AUDIO = BASE / "audio"
 W, H, FPS = 1080, 1920, 24
 FONT_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-VOICE = os.environ.get("TTS_VOICE", "id-ID-GadisNeural")
+VOICE = os.environ.get("TTS_VOICE", "elevenlabs-putra")  # seg*.mp3 pre-generated ElevenLabs Putra, jangan edge-tts
 RATE = os.environ.get("TTS_RATE", "+0%")   # tempo normal, jangan dicepetin
 TARGET = 82.0
-ATEMPO_MAX = 1.10                          # batas keras percepatan suara
+ATEMPO_MAX = 1.00  # suara Putra tempo asli, jangan dicepetin sama sekali                          # batas keras percepatan suara
 PAUSE, TAIL = 0.28, 1.0
 
 DATA = {
