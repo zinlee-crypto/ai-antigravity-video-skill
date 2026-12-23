@@ -3,8 +3,9 @@
 
 Render HANYA di GitHub Actions (workflow render-peta.yml, input
 project=peta-wilayah-warisan). Untuk persetujuan Febry dulu; TIDAK
-upload otomatis. Narasi suara cewek bawaan edge-tts id-ID-GadisNeural tempo asli
-(atempo 1.00), keputusan Febry 23 Des 2026 sesudah Putra terblokir. Watermark @Echoes_History_88 putih 50% transparan di
+upload otomatis. Narasi suara bawaan Muse TTS bahasa Indonesia speed 108 (suara video
+Benua Asia gMYkMajAYwA), pilihan Febry 24 Des 2026: Gadis terlalu kaku.
+Segmen pre-generated audio/seg1-8.mp3. Watermark @Echoes_History_88 putih 50% transparan di
 tengah frame, 56px, semua frame (perintah Febry 22 Des 2026).
 Lapisan Sriwijaya/Majapahit adalah SKEMA pengaruh (mandala kesetiaan),
 bukan batas resmi; Hindia Belanda digambar dari poligon Indonesia
@@ -150,7 +151,7 @@ def make_canvas(hl):
         draw_rings(d, indo, (226,232,240), outline=(255,255,255), width=3)
     return img
 
-# ---------- audio: Gadis edge-tts di Actions, tempo asli ----------
+# ---------- audio: seg Muse TTS pre-generated ----------
 def ensure_audio():
     AUDIO.mkdir(exist_ok=True)
     for i, sc in enumerate(SCENES, 1):
