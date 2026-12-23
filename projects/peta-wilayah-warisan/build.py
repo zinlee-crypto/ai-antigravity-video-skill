@@ -120,6 +120,12 @@ def blob(d, pts, fill, outline):
     d.polygon(pp, fill=fill)
     d.line(pp+[pp[0]], fill=outline, width=7, joint="curve")
 
+def draw_rings(d, rings, fill, outline=(255, 255, 255), width=2):
+    for ring in rings:
+        pts = [proj(lon, lat) for lon, lat in ring]
+        d.polygon(pts, fill=fill)
+        d.line(pts + [pts[0]], fill=outline, width=width, joint="curve")
+
 def make_canvas(hl):
     img = Image.new("RGB", (CW, CH), SEA_TOP)
     grad = np.zeros((CH, 1, 3), dtype=np.uint8)
