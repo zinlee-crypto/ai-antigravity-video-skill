@@ -11,7 +11,9 @@ Ramayana; Portugis abad ke-16 membagi Sunda Besar (barat) dan Sunda Kecil
 (Bali-Timor); Paparan Sunda dinamai Molengraaff dan Weber 1919; asal kata
 Sanskerta suddha masih diperdebatkan; Panthera tigris sondaica dan
 Rhinoceros sondaicus. Warna/garis SKEMA sederhana poligon modern, bukan
-peta resmi. Data Natural Earth admin-0 50m. PIL + numpy, ffmpeg.
+peta resmi. Stickman ekspresif vektor PIL per adegan (permintaan Febry
+26 Des 2026), pojok kanan area aman, tidak menutup caption/panel/WM.
+Data Natural Earth admin-0 50m. PIL + numpy, ffmpeg.
 1080x1920, 24 fps.
 """
 
@@ -59,6 +61,13 @@ SCENES = [
          cta="Menurut lo, kenapa namanya bisa menyebar sejauh itu?",
          text="Nama kerajaan di barat Jawa akhirnya dipakai untuk kawasan raksasa. Menurut lo, kenapa bisa menyebar sejauh itu?"),
 ]
+
+# Stickman per adegan: (ekspresi, cx, cy). Kanan bawah (cy~1380, di atas
+# label skema 1565 & caption 1710); adegan giant/panel (1,3,5,7) naik ke
+# cy~720 supaya tidak menutup teks raksasa/panel 1080-1510. WM tengah aman.
+STICK = [("kaget", 885, 720), ("nunjuk", 885, 1380), ("wow", 885, 720),
+         ("mikir", 885, 1380), ("nunjuk", 885, 720), ("wow", 885, 1380),
+         ("kaget", 885, 720), ("mikir", 885, 1400)]
 
 
 def ensure_data():
@@ -293,6 +302,110 @@ def word_at(i, ts):
         acc += dur
     return None
 
+def draw_stickman(d, cx, cy, scale, expression, t):
+    """Stickman vektor PIL, tinggi ~260*scale px. t = detik dalam adegan
+    (bob/goyang halus). Ekspresi: kaget, wow, mikir, nunjuk, bingung, kagum."""
+    u = scale
+    cx += math.sin(t * 2.3) * 4 * u
+    cy += math.sin(t * 4.0) * 6 * u
+    ink, paper = (12, 12, 16), (255, 255, 255)
+    lw = max(5, int(13 * u))
+    hr = 52 * u                       # radius kepala
+    hx, hy = cx, cy - 78 * u          # pusat kepala
+    neck = (cx, cy - 24 * u)
+    hip = (cx, cy + 48 * u)
+    tilt = 10 * u if expression == "bingung" else 0
+    hx += tilt
+
+    def limb(pts):
+        d.line(pts, fill=ink, width=lw, joint="curve")
+        for px, py in pts[1:]:
+            d.ellipse([px - lw / 2, py - lw / 2, px + lw / 2, py + lw / 2],
+                      fill=ink)
+
+    def star(sx, sy, r):
+        pts = []
+        for k in range(10):
+            ang = -math.pi / 2 + k * math.pi / 5
+            rr = r if k % 2 == 0 else r * 0.45
+            pts.append((sx + rr * math.cos(ang), sy + rr * math.sin(ang)))
+        d.polygon(pts, fill=(250, 204, 21), outline=ink, width=max(2, int(3 * u)))
+
+    # kaki + badan (di belakang kepala)
+    limb([hip, (cx - 44 * u, cy + 118 * u)])
+    limb([hip, (cx + 44 * u, cy + 118 * u)])
+    limb([neck, hip])
+    # lengan per ekspresi
+    sh_l, sh_r = (cx - 6 * u, cy - 14 * u), (cx + 6 * u, cy - 14 * u)
+    if expression == "kaget":        # tangan di pipi
+        limb([sh_l, (cx - 62 * u, cy + 18 * u), (hx - hr - 2 * u, hy + 22 * u)])
+        limb([sh_r, (cx + 62 * u, cy + 18 * u), (hx + hr + 2 * u, hy + 22 * u)])
+    elif expression == "wow":        # tangan ke atas
+        wave = math.sin(t * 6.0) * 8 * u
+        limb([sh_l, (cx - 58 * u, cy - 52 * u), (cx - 74 * u + wave, cy - 104 * u)])
+        limb([sh_r, (cx + 58 * u, cy - 52 * u), (cx + 74 * u - wave, cy - 104 * u)])
+    elif expression == "nunjuk":     # tangan kiri menunjuk ke peta (kiri)
+        limb([sh_l, (cx - 66 * u, cy - 34 * u), (cx - 108 * u, cy - 58 * u)])
+        limb([sh_r, (cx + 52 * u, cy + 34 * u), (cx + 62 * u, cy + 78 * u)])
+    elif expression in ("mikir", "bingung"):  # tangan ke dagu, satunya menyilang
+        limb([sh_r, (cx + 56 * u, cy + 30 * u), (hx + 26 * u, hy + hr - 6 * u)])
+        limb([sh_l, (cx - 50 * u, cy + 36 * u), (cx + 30 * u, cy + 52 * u)])
+    elif expression == "kagum":      # tangan terkatup di dada
+        limb([sh_l, (cx - 48 * u, cy + 40 * u), (cx - 4 * u, cy + 30 * u)])
+        limb([sh_r, (cx + 48 * u, cy + 40 * u), (cx + 4 * u, cy + 30 * u)])
+    else:
+        limb([sh_l, (cx - 56 * u, cy + 40 * u), (cx - 64 * u, cy + 82 * u)])
+        limb([sh_r, (cx + 56 * u, cy + 40 * u), (cx + 64 * u, cy + 82 * u)])
+    # kepala
+    d.ellipse([hx - hr, hy - hr, hx + hr, hy + hr], fill=paper,
+              outline=ink, width=max(4, int(8 * u)))
+    ex, ey = 20 * u, hy - 8 * u       # jarak & tinggi mata
+    bw = max(3, int(6 * u))           # tebal alis/mulut
+    if expression == "kaget":
+        for sgn in (-1, 1):
+            d.arc([hx + sgn * ex - 16 * u, ey - 38 * u,
+                   hx + sgn * ex + 16 * u, ey - 14 * u], 200, 340,
+                  fill=ink, width=bw)
+            d.ellipse([hx + sgn * ex - 13 * u, ey - 15 * u,
+                       hx + sgn * ex + 13 * u, ey + 15 * u],
+                      fill=paper, outline=ink, width=bw)
+            d.ellipse([hx + sgn * ex - 5 * u, ey - 5 * u,
+                       hx + sgn * ex + 5 * u, ey + 5 * u], fill=ink)
+        d.ellipse([hx - 13 * u, hy + 16 * u, hx + 13 * u, hy + 44 * u],
+                  fill=paper, outline=ink, width=bw)          # mulut O
+    elif expression == "wow":
+        star(hx - ex, ey, 17 * u); star(hx + ex, ey, 17 * u)
+        d.arc([hx - 26 * u, hy + 2 * u, hx + 26 * u, hy + 46 * u], 15, 165,
+              fill=ink, width=max(4, int(8 * u)))             # senyum lebar
+    elif expression in ("mikir", "bingung"):
+        d.line([hx - ex - 15 * u, ey - 26 * u, hx - ex + 15 * u, ey - 16 * u],
+               fill=ink, width=bw)                            # alis miring
+        d.line([hx + ex - 15 * u, ey - 16 * u, hx + ex + 15 * u, ey - 26 * u],
+               fill=ink, width=bw)
+        for sgn in (-1, 1):
+            d.ellipse([hx + sgn * ex - 6 * u, ey - 6 * u,
+                       hx + sgn * ex + 6 * u, ey + 6 * u], fill=ink)
+        d.line([hx - 14 * u, hy + 32 * u, hx + 12 * u, hy + 26 * u],
+               fill=ink, width=bw)                            # mulut miring
+        bob_q = math.sin(t * 3.0) * 5 * u
+        text_out(d, (hx + hr + 26 * u, hy - hr - 16 * u + bob_q), "?",
+                 font(76 * u), fill=(250, 204, 21), ow=max(4, int(9 * u)))
+    elif expression == "kagum":
+        for sgn in (-1, 1):
+            d.arc([hx + sgn * ex - 15 * u, ey - 36 * u,
+                   hx + sgn * ex + 15 * u, ey - 14 * u], 200, 340,
+                  fill=ink, width=bw)                         # alis naik
+            d.ellipse([hx + sgn * ex - 6 * u, ey - 6 * u,
+                       hx + sgn * ex + 6 * u, ey + 6 * u], fill=ink)
+        d.ellipse([hx - 9 * u, hy + 18 * u, hx + 9 * u, hy + 38 * u],
+                  fill=paper, outline=ink, width=bw)          # mulut o kecil
+    else:  # nunjuk / netral: mata titik, mulut bicara
+        for sgn in (-1, 1):
+            d.ellipse([hx + sgn * ex - 6 * u, ey - 6 * u,
+                       hx + sgn * ex + 6 * u, ey + 6 * u], fill=ink)
+        d.ellipse([hx - 12 * u, hy + 16 * u, hx + 12 * u, hy + 38 * u],
+                  fill=ink)
+
 def render():
     OUT.mkdir(parents=True, exist_ok=True)
     canvases = {}
@@ -382,6 +495,12 @@ def render():
             for li, ln in enumerate(wrap_fit(d, sc["cta"], 64)):
                 text_fit(d, (W / 2, 1150 + li * 92), ln, 64,
                          fill=(250, 204, 21), ow=9)
+        # Stickman ekspresif (pop-in di awal adegan); caption digambar
+        # sesudahnya supaya selalu di atas bila bersentuhan.
+        expr, sx, sy = STICK[i]
+        pop_t = min(1.0, ts / 0.4)
+        s_scale = 0.55 + 0.45 * ease(pop_t) + 0.10 * math.sin(pop_t * math.pi)
+        draw_stickman(d, sx, sy, s_scale, expr, ts)
         text_fit(d, (W / 2, 1565), "warna dan garis = skema sederhana, bukan peta resmi", 32, ow=5)
         w = word_at(i, ts)
         if w:
