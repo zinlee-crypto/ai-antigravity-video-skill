@@ -1,0 +1,3 @@
+# Peta Alaska Rusia
+"Rusia Pernah Punya Wilayah di Amerika, Lalu Menjualnya" — 9 adegan, suara Muse TTS id speed108 (Benua Asia), WM @Echoes_History_88 50% tengah 56px. Render GitHub Actions workflow render-peta.yml input project=peta-alaska-rusia, output alaska-rusia-dijual.mp4 + contact-sheet-qa.png. Untuk persetujuan Febry dulu, tidak upload otomatis.
+Fakta: $7,2 jt, 04.00 30 Mar 1867, 1.518.800 km² (Britannica), Sitka 18 Okt 1867, cek 1 Agu 1868. Indonesia 1.904.569 km² → Alaska ±80% Indonesia. Tanpa tanggal ratifikasi Senat. Satu satuan layar: km². Skema dari poligon modern, bukan peta resmi.
