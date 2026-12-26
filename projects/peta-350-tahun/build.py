@@ -332,12 +332,10 @@ def render():
             frame = Image.blend(prev, frame, ease(ts / 0.5))
         d = ImageDraw.Draw(frame)
         # Judul persisten kiri atas + garis kuning (gaya referensi)
-        d.rectangle([44, 70, 56, 196], fill=(250,204,21))
-        text_out(d, (76, 98), "DIJAJAH 350 TAHUN?", font(44), ow=5)
-        # rata kiri manual: gambar ulang menimpa dengan anchor lm
-        d.rectangle([60, 66, 640, 130], fill=(10,95,130))
-        d.text((76, 98), "DIJAJAH 350 TAHUN?", font=font(44), fill=(255,255,255), anchor="lm", stroke_width=5, stroke_fill=(10,10,12))
-        d.text((76, 156), "PETA BILANG LAIN", font=font(44), fill=(250,204,21), anchor="lm", stroke_width=5, stroke_fill=(10,10,12))
+        # Margin aman: garis di x=48, teks rata kiri mulai x=84 (font 40)
+        d.rectangle([48, 70, 60, 196], fill=(250,204,21))
+        d.text((84, 98), "DIJAJAH 350 TAHUN?", font=font(40), fill=(255,255,255), anchor="lm", stroke_width=5, stroke_fill=(10,10,12))
+        d.text((84, 156), "PETA BILANG LAIN", font=font(40), fill=(250,204,21), anchor="lm", stroke_width=5, stroke_fill=(10,10,12))
         if sc.get("title"):
             f, _ = fit_font(d, sc["title"], 52, max_w=W * 0.7)
             tw = d.textlength(sc["title"], font=f)
