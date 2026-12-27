@@ -1,0 +1,9 @@
+# peta-sriwijaya-pusat
+
+"Di Mana Pusat Sriwijaya?" — video peta animasi Echoes of History, gaya referensi Reel (judul persisten kiri atas margin aman x=84 "SRIWIJAYA: PUSATNYA / DI MANA?", kapsul label, titik kandidat menyala bergantian, garis kapal India–Tiongkok lewat Selat Malaka, kartu prasasti Palembang, siluet candi bata Muaro Jambi, rumah panggung tepi sungai memudar, zoom-pan, tanpa gambar orang, tanpa stickman).
+
+- Naskah Febry 28 Des 2026 01.25 WIB untuk Senin malam 22.00, 7 adegan persis (penajaman ringan: Muaro Jambi "Hindu-Buddha"; tambahan kalimat pendek adegan 2/4/6 agar durasi masuk target); narasi Muse TTS id speed 108 (`audio/seg1-7.mp3`, total 65,0 dtk; estimasi video ±67,7 dtk dengan jeda+ekor, masuk target 65–70 dtk).
+- Render HANYA di GitHub Actions: workflow Render Peta, input `project=peta-sriwijaya-pusat`, artifact `video-hasil` berisi `sriwijaya-pusatnya-di-mana.mp4` + `contact-sheet-qa.png`. Belum commit/render/upload — menunggu parent (render Padri lagi jalan) + persetujuan Febry (calon slot Senin 28 Des 22.00 WIB).
+- Watermark @Echoes_History_88 putih 50% transparan tengah frame 56px. Label "warna dan garis = skema sederhana, bukan peta resmi" semua frame. Subtitle karaoke satu kata. Kanvas diperluas ke barat/timur (68–128 BT, 36 LU–12 LS) agar India dan Tiongkok muat adegan jalur dagang.
+- Cek fakta: terverifikasi, netral antar teori, detail di `naskah-final.txt` (Kedukan Bukit 682/605 Saka kadang dikonversi 683; Talang Tuwo 684; Muaro Jambi Hindu-Buddha; teori Muara Takus/Kedah/Chaiya; dugaan kayu tepi sungai bukan kepastian).
+- `py_compile` OK, AST unknown calls = []. QA visual belum — cek contact sheet sesudah render (judul persisten, garis kapal India–Tiongkok, kartu prasasti, siluet candi, rumah memudar, label kandidat adegan 5/7 tidak bertabrakan).
