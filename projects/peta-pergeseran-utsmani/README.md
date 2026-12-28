@@ -1,0 +1,9 @@
+# peta-pergeseran-utsmani
+
+"Utsmani: Runtuh Karena Musuh atau dari Dalam?" — video peta animasi Echoes of History seri Pergeseran Peta #6, gaya referensi Reel (judul persisten kiri atas margin aman x=84 "UTSMANI: RUNTUH / KARENA APA?", kapsul tahun, peta tiga benua mengembang lalu menyusut/padam 1922, dua panah mentok di Wina, potongan wilayah lepas abad ke-19, zoom-pan, tanpa gambar orang, tanpa stickman).
+
+- Naskah Febry, 7 adegan (1922 dan penutup dipisah agar enak; kalimat penjelas pendek ditambah lalu dipadatkan agar durasi masuk target); narasi Muse TTS id speed 108 (`audio/seg1-7.mp3`, total 59,4 dtk; estimasi video ±62,1 dtk dengan jeda+ekor, masuk target 50–65 dtk).
+- Render HANYA di GitHub Actions: workflow Render Peta, input `project=peta-pergeseran-utsmani`, artifact `video-hasil` berisi `utsmani-runtuh.mp4` + `contact-sheet-qa.png`. Belum commit/render/upload — proyek lokal saja, menunggu parent + persetujuan Febry.
+- Watermark @Echoes_History_88 putih 50% transparan tengah frame 56px. Label "warna dan garis = skema sederhana, bukan peta resmi" semua frame. Subtitle karaoke satu kata. Kanvas Eropa–Asia Barat–Afrika Utara (-18–58 BT, 62–8 LU); wilayah puncak/penyusutan/padam diwarnai dari poligon modern sebagai skema, sebagian dipotong kotak lon/lat (Kroasia, pesisir Laut Hitam, Arabia barat, Georgia). Peta berhenti di masa sejarah (1922), tidak membahas batas/sengketa masa kini.
+- Cek fakta: terverifikasi, detail di `naskah-final.txt` (penajaman terbuka: 1299 tanggal tradisional/perkiraan; kesultanan dihapus tepatnya 1 Nov 1922; abad ke-19 gabungan faktor luar dan dalam).
+- `py_compile` OK, AST unknown calls = []. QA visual belum — cek contact sheet sesudah render (judul persisten, hook menyusut tiga tahap, titik Osman/Konstantinopel, panah Wina tidak menutupi label, potongan abu-abu abad ke-19, peta padam 1922, label DARI LUAR?/DARI DALAM? tidak bertabrakan dengan CTA).
