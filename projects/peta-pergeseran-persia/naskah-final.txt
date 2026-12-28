@@ -1,0 +1,34 @@
+Persia: Ditaklukkan, Tapi Siapa yang Berubah?
+Seri Pergeseran Peta #2 — Echoes of History
+Judul persisten: PERSIA: DITAKLUKKAN, SIAPA BERUBAH?
+Format vertikal 9:16, peta animasi, subtitle satu kata, gaya referensi (judul persisten kiri atas margin aman x>=84, kapsul label tahun, tanpa stickman/orang).
+Naskah Febry (penajaman fakta terbuka di bawah, isi sama).
+
+1. Hook — Label: PETA RAKSASA — poligon Akhemeniyah raksasa lalu retak/pecah
+"Aleksander Agung menaklukkan Persia. Tapi beneran menang total, atau dia malah ikut jadi Persia? Peta raksasa ini runtuh, tapi budayanya tidak ikut hilang."
+
+2. Akhemeniyah mengembang — Kapsul: ±550 SM — poligon oranye Mesir sampai Lembah Indus
+"Sekitar tahun 550 sebelum Masehi, Koresh Agung membangun Kekaisaran Akhemeniyah. Penerusnya memperluasnya, sampai membentang dari Mesir di barat hingga Lembah Indus di timur."
+
+3. Warna berganti — Kapsul: 330 SM — poligon sama berganti biru (Aleksander)
+"Tahun 330 sebelum Masehi, Aleksander meruntuhkan dinasti itu. Tapi ia memakai sebagian adat istana Persia, dan tetap memakai sejumlah pejabat Persia untuk memerintah wilayahnya."
+
+4. Sasaniyah menyala — Kapsul: 224–651 — poligon hijau Iran–Mesopotamia, label Romawi di barat
+"Persia bangkit lagi lewat Sasaniyah, dari tahun 224 sampai 651. Selama berabad-abad, mereka jadi saingan berat Romawi, lalu Romawi Timur di perbatasan baratnya."
+
+5. Safawi lalu Qajar — DUA FASE VISUAL TERPISAH: fase 1 kapsul "1501 · SAFAWI" poligon ungu Iran+Kaukasus menyatu; fase 2 kapsul "1813 · 1828 · QAJAR" Kaukasus merah lepas, poligon menyusut. Penyusutan BUKAN Safawi.
+"Tahun 1501, Safawi menyatukan Iran kembali. Jauh sesudahnya, pada era Qajar, perjanjian tahun 1813 dan 1828 membuat wilayah di Kaukasus lepas ke Rusia."
+
+6. Penutup — Label: MENURUT LO? — pertanyaan kuning
+"Jadi, yang ditaklukkan bisa mengubah penakluknya. Menurut lo, yang lebih kuat itu pedang atau budaya?"
+
+Catatan kaki layar: warna dan garis = skema sederhana, bukan peta resmi.
+Peta berhenti di masa sejarah; tidak membahas batas/sengketa masa kini.
+
+CEK FAKTA (web, 28 Des 2026) — terverifikasi, dua penajaman terbuka:
+- Koresh Agung ~550 SM ✓ menaklukkan Media/Astyages, fondasi Akhemeniyah (559 SM raja Anshan/Persis). PENAJAMAN: rentang Mesir–Indus bukan di masa Koresh sendiri — Mesir ditaklukkan Kambises II 525 SM, Indus era Darius I; naskah Febry sudah menulis "yang kemudian membentang", dipertahankan sebagai "Penerusnya memperluasnya, sampai membentang...".
+- Aleksander 330 SM ✓ Darius III mati/dibunuh 330 SM, dinasti Akhemeniyah runtuh (Gaugamela 331 SM). Adat istana ✓: memakai sebagian pakaian/seremoni istana Persia sesudah 330 SM; pejabat Persia ✓: sejumlah bangsawan Persia dipertahankan/diangkat jadi satrap (mis. Mazaeus di Babilon). Kata "sebagian/sejumlah" dipertahankan agar tidak berlebihan.
+- Sasaniyah 224–651 ✓ Ardashir I 224, Yazdegerd III wafat 651; saingan berat Romawi lalu Romawi Timur (Bizantium) ✓.
+- Safawi 1501 ✓ Ismail I dimahkotai di Tabriz, menyatukan Iran kembali.
+- Kaukasus 1813/1828 ✓ Perjanjian Gulistan 1813 + Turkmenchay 1828, wilayah Kaukasus selatan lepas ke Rusia. PENAJAMAN PENTING: itu era Qajar (1789/1796–1925), jauh sesudah Safawi berakhir (1722/1736) — visual adegan 5 dipisah dua fase + kapsul tahun/dinasti, tidak menggambarkan Safawi menyusut.
+- Ending pertanyaan terbuka, netral.
