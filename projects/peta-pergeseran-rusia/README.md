@@ -1,0 +1,9 @@
+# peta-pergeseran-rusia
+
+"Rusia: Jual Alaska, Blunder Terbesar?" — video peta animasi Echoes of History, seri Pergeseran Peta #4 (judul persisten kiri atas margin aman x=84 "RUSIA: JUAL ALASKA, / BLUNDER TERBESAR?", kapsul tahun 1480/1552→1639/1741, warna Rusia meluas Moskow→Kazan→Siberia→Pasifik→Alaska, Alaska kuning berkedip di hook lalu ganti biru 1867, kartu "$7,2 JUTA", zoom-pan, tanpa gambar orang, tanpa stickman).
+
+- Naskah Febry 6 adegan (dipadatkan/ditambah ringan agar durasi masuk target); narasi Muse TTS id speed 108 (`audio/seg1-6.mp3`, total narasi 59,6 dtk; estimasi video ±62,0 dtk dengan jeda+ekor, masuk target 50–65 dtk).
+- Render HANYA di GitHub Actions: workflow Render Peta, input `project=peta-pergeseran-rusia`, artifact `video-hasil` berisi `rusia-jual-alaska.mp4` + `contact-sheet-qa.png`. Belum commit/render/upload — menunggu persetujuan Febry.
+- Watermark @Echoes_History_88 putih 50% transparan tengah frame 56px. Label "warna dan garis = skema sederhana, bukan peta resmi" semua frame. Subtitle karaoke satu kata. Kanvas Moskow–Alaska satu bentang (bujur Amerika digeser +360, Alaska blob skema di atas poligon AS modern).
+- Cek fakta: terverifikasi, detail di `naskah-final.txt`. Koreksi terbuka: upeti resmi berhenti 1476, 1480 Perlawanan Ugra menegaskan lepas dari Gerombolan Emas (narasi "menegaskan lepas"); Kazan 1552; Pasifik/Okhotsk 1639; Bering-Chirikov 1741; jual 1867 $7,2 jt karena jauh/mahal dijaga/rawan direbut Inggris; demam emas besar belakangan (Klondike 1896). Tanpa hook 2 sen/acre (sudah di video Alaska sebelumnya), peta berhenti di masa sejarah, tanpa sengketa masa kini.
+- `py_compile` OK, AST unknown calls = []. QA visual belum — cek contact sheet sesudah render (judul persisten, Alaska berkedip hook, perluasan warna adegan 3, panah menyeberang adegan 4, Alaska ganti biru + kartu adegan 5, label tidak bertabrakan).
