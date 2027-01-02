@@ -1,0 +1,47 @@
+JAKARTA 500: EMPAT NAMA, SATU KOTA
+Echoes of History — proyek peta-jakarta-500, dibangun 2 Januari 2027 dari paket usulan Sabtu 12.00 WIB (belum dirender/dijadwalkan/diunggah; menunggu kata Febry)
+Paket: ~/workspace/proactivity/2027-01-01-jakarta-500/paket-jakarta-500-sabtu-1200.txt
+Format vertikal 9:16, ±64 detik, peta animasi, subtitle satu kata, WM @Echoes_History_88 50% tengah.
+Catatan kaki layar: warna dan garis = skema sederhana, bukan peta resmi. Peta vektor skematis buatan sendiri (pesisir utara Jawa, muara Ciliwung, blob kota membesar per era), tanpa stickman/orang.
+
+KOREKSI TERBUKA DARI PAKET (cek fakta web 2 Jan 2027):
+1. Paket narasi membuka "Tahun ini Jakarta genap lima ratus tahun" — di Januari 2027 belum genap. Genapnya 22 Juni 2027 (1527+500). Narasi diubah jadi "menuju lima ratus tahun. Genapnya nanti, dua puluh dua Juni dua ribu dua puluh tujuh." Judul upload dari paket dipertahankan persis atas instruksi tugas, tapi deskripsi diluruskan memakai "menuju/genap pada 22 Juni 2027".
+2. Paket deskripsi menulis kota baru 1619 "bernama Batavia" sehingga terbaca penamaan resmi 1619. Diluruskan: Jayakarta dibumihanguskan 28-30 Mei 1619 oleh Coen/VOC; nama Batavia resmi dipakai 1621 (upacara penamaan 18 Januari 1621; Pemerintah Stad Batavia dibentuk 4 Maret 1621). Narasi dan deskripsi memisahkan dua tahun itu.
+3. Paket "merebut pelabuhan itu dari pengaruh Portugis" ditajami jadi "mengusir Portugis": sumber resmi Dinas Kebudayaan menyebut Sunda Kalapa sudah dikuasai tentara Demak pimpinan Faletehan, lalu 22 Juni 1527 Faletehan mengalahkan dan mengusir Portugis dan mengganti nama jadi Jayakarta.
+4. Ejaan resmi sumber DKI adalah "Sunda Kalapa"; narasi/judul memakai bentuk populer "Sunda Kelapa" dari paket. Keduanya merujuk pelabuhan yang sama.
+5. Tanggal persis pergantian nama 1942 beda antar sumber resmi (jakarta.go.id: 8 Agustus 1942; Dinas Kebudayaan: maklumat Gunseikan 10 Desember 1942), jadi narasi hanya menyebut tahun 1942, seperti paket.
+
+ADEGAN 1 — HOOK (menuju 500, 4 nama 1 kota)
+Tahun ini, Jakarta menuju lima ratus tahun. Genapnya nanti, dua puluh dua Juni dua ribu dua puluh tujuh. Tapi kota ini pernah punya empat nama.
+
+ADEGAN 2 — SUNDA KELAPA
+Awalnya, di muara Sungai Ciliwung di pesisir utara Jawa, ada pelabuhan penting Kerajaan Sunda bernama Sunda Kelapa.
+
+ADEGAN 3 — JAYAKARTA 22 JUNI 1527
+Dua puluh dua Juni seribu lima ratus dua puluh tujuh, pasukan Fatahillah mengusir Portugis, lalu mengganti namanya jadi Jayakarta: kemenangan yang sempurna.
+
+ADEGAN 4 — HARI LAHIR DIHITUNG DARI 1527
+Tanggal itu yang sekarang dihitung sebagai hari lahir Jakarta. Jadi umur lima ratus tahunnya dihitung dari Jayakarta, bukan dari nama Jakarta.
+
+ADEGAN 5 — JAYAKARTA HANCUR 1619
+Tapi nama itu tidak bertahan lama. Tahun seribu enam ratus sembilan belas, Jan Pieterszoon Coen dan VOC membumihanguskan Jayakarta.
+
+ADEGAN 6 — BATAVIA RESMI 1621
+Di atas reruntuhannya dibangun kota benteng baru, yang nama resminya, Batavia, dipakai sejak seribu enam ratus dua puluh satu, lebih dari tiga abad.
+
+ADEGAN 7 — JAKARTA LAGI 1942 + PENUTUP
+Baru pada masa pendudukan Jepang, tahun seribu sembilan ratus empat puluh dua, nama Jakarta dipakai lagi. Empat nama, satu muara. Menurut lo, ini kota yang sama, atau empat kota berbeda?
+
+CATATAN FAKTA (cek web 2 Jan 2027):
+- Sunda Kalapa pelabuhan Kerajaan Pajajaran/Sunda, Sungai Ciliwung jalur transportasi penting; jakarta.go.id: Jakarta bermula dari pelabuhan kecil di estuari Sungai Ciliwung, Kalapa pelabuhan utama kerajaan Sunda.
+- 22 Juni 1527 Faletehan/Fatahillah mengalahkan dan mengusir Portugis dari Sunda Kalapa, mengganti nama jadi Jayakarta yang artinya kemenangan yang sempurna (Dinas Kebudayaan DKI).
+- 22 Juni 1527 ditetapkan Hari Kelahiran DKI Jakarta lewat SK 23 Februari 1956 (Dinas Kebudayaan DKI); jadi genap 500 tahun pada 22 Juni 2027, bukan Januari 2027. Pemprov DKI membuka rangkaian 5 Abad Jakarta malam tahun baru 2026/2027, 500 kegiatan + 50 flagship sepanjang 2027, usia 500 tahun jatuh 22 Juni 2027 (laporan 1 Jan 2027).
+- 28-30 Mei 1619 Jan Pieterszoon Coen menyerang dan membumihanguskan Keraton Jayakarta (Dinas Kebudayaan DKI). Nama Batavia dipilih VOC, upacara penamaan 18 Januari 1621; Pemerintah Stad Batavia dibentuk 4 Maret 1621 (Dinas Kebudayaan + jakarta.go.id lini masa). Dinas Kebudayaan menulis Coen "mengubah nama Jayakarta menjadi Batavia" sesudah serangan 1619, jadi narasi tidak mengklaim 1619 sebagai penamaan resmi, melainkan nama resmi dipakai sejak 1621.
+- Batavia lebih dari tiga abad: 1621 sampai 1942 = 321 tahun.
+- Pendudukan Jepang 1942-1945: Batavia berganti nama menjadi Jakarta / Jakarta Tokubetsu Shi (jakarta.go.id; Dinas Kebudayaan: 10 Desember 1942 maklumat Gunseikan; lini masa jakarta.go.id: 8 Agustus 1942 — tanggal persis tidak disebut di narasi).
+
+SUMBER:
+- Dinas Kebudayaan DKI Jakarta, Sejarah Singkat Jakarta: https://dinaskebudayaan.jakarta.go.id/content/uploads/artikel/SEJARAH_SINGKAT_JAKARTA-2023.pdf
+- Pemprov DKI Jakarta, Sejarah Jakarta: https://www.jakarta.go.id/sejarah-jakarta
+- Batavia, Dutch East Indies (upacara penamaan 18 Januari 1621): https://en.wikipedia.org/wiki/Batavia,_Dutch_East_Indies
+- Rangkaian 5 Abad Jakarta, 500 kegiatan, genap 22 Juni 2027 (1 Jan 2027): https://strategi.co.id/berita/drone-bundaran-hi-rekor-muri/
