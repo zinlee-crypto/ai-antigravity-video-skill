@@ -1,0 +1,42 @@
+JEPANG: MELUAS 50 TAHUN, MENYUSUT PADA 1945
+Echoes of History — proyek peta-jepang-menyusut, BELUM dirender/di-upload.
+Sumber: ~/workspace/proactivity/2026-12-30-pergeseran-peta-lanjutan/paket-pergeseran-peta-jumat-sabtu.txt (bagian 3, Jepang)
+Format vertikal 9:16, ±68,6 detik, peta Asia-Pasifik animasi skematis, subtitle karaoke satu kata, WM @Echoes_History_88 50% tengah 56px, judul persisten, kapsul tanggal, tanpa stickman.
+Catatan kaki layar: warna dan garis = skema sederhana, bukan peta resmi.
+
+KOREKSI TERBUKA (penting):
+- Judul paket "Jepang: Meluas 35 Tahun, Menyusut dalam Sehari?" SALAH hitung untuk ekspansinya. Ekspansi 1895 (Taiwan) sampai 1945 = 50 tahun, bukan 35.
+- Angka 35 tahun itu lama Korea dianeksasi/dijajah: 1910-1945. Jadi koreksinya bukan membuang angka 35, tapi menaruhnya di tempat yang benar (adegan 2), dan judul/narasi memakai 50 tahun (adegan 1 menyebut koreksinya terang-terangan: "Bukan tiga puluh lima").
+- "Menyusut dalam sehari" juga dilunakkan jadi "Menyusut pada 1945": pengumuman menyerah Agustus 1945, penyerahan resmi 2 September 1945, pelepasan wilayah berjalan sesudahnya — bukan literally satu hari.
+- Tanpa glorifikasi: pendudukan disebut pendudukan, korban sipil Asia disebut jujur ringkas (kekerasan, kerja paksa, kelaparan), tanpa gore dan tanpa angka korban yang diperdebatkan. Sengketa pulau modern tidak disebut sama sekali.
+
+ADEGAN 1 — HOOK (puncak pendudukan skematis)
+Jepang meluas lima puluh tahun, lalu menyusut ke kepulauannya sendiri. Bukan tiga puluh lima: hitungannya mulai seribu delapan ratus sembilan puluh lima.
+
+ADEGAN 2 — 1895 TAIWAN, 1910 KOREA
+Tahun itu, Perjanjian Shimonoseki menyerahkan Taiwan dari Tiongkok ke Jepang. Tahun seribu sembilan ratus sepuluh, Korea dianeksasi, lalu dijajah tiga puluh lima tahun.
+
+ADEGAN 3 — 1931 MANCHURIA, 1932 MANCHUKUO
+Tahun seribu sembilan ratus tiga puluh satu, Manchuria direbut. Setahun kemudian, Jepang mendirikan negara boneka Manchukuo di timur laut Tiongkok.
+
+ADEGAN 4 — AWAL 1940-AN ASIA TENGGARA + PASIFIK
+Awal seribu sembilan ratus empat puluhan, pendudukan Jepang sampai Asia Tenggara dan Pasifik. Warga sipil Asia mengalami kekerasan, kerja paksa, dan kelaparan.
+
+ADEGAN 5 — 1945 MENYERAH
+Agustus seribu sembilan ratus empat puluh lima, Jepang mengumumkan menyerah; resmi dua September. Korea, Taiwan, dan Manchuria lepas, wilayah seberang lautnya hilang.
+
+ADEGAN 6 — 1952 KEDAULATAN PULIH, 1972 OKINAWA
+Seribu sembilan ratus lima puluh dua, Perjanjian San Francisco memulihkan kedaulatan Jepang. Okinawa baru kembali tahun seribu sembilan ratus tujuh puluh dua.
+
+ADEGAN 7 — PENUTUP
+Lima puluh tahun meluas, runtuh pada seribu sembilan ratus empat puluh lima. Menurutmu, ekspansi secepat itu memang tidak pernah bisa bertahan?
+
+CATATAN FAKTA (verifikasi web 2 Jan 2027):
+- 17 April 1895 Perjanjian Shimonoseki mengakhiri Perang Tiongkok-Jepang Pertama; Tiongkok Qing menyerahkan Taiwan (dan Kepulauan Penghu) ke Jepang. Narasi menyederhanakan "Tiongkok" tanpa menyebut Qing/Penghu.
+- Korea jadi protektorat 1905, dianeksasi resmi 1910 (perjanjian 22 Agustus, berlaku 29 Agustus 1910), dijajah sampai 15 Agustus 1945 = 35 tahun. Inilah asal angka 35 yang keliru dipakai judul paket untuk seluruh ekspansi.
+- September 1931 Jepang merebut Manchuria (Insiden Mukden); 1 Maret 1932 negara boneka Manchukuo didirikan.
+- 1941-1942 pendudukan meluas ke Asia Tenggara (Malaya, Singapura, Hindia Belanda/Indonesia, Filipina, Burma, Indochina) dan Pasifik; pendudukan membawa kekerasan terhadap sipil, kerja paksa, dan kelaparan di banyak wilayah — disebut tanpa angka.
+- 15 Agustus 1945 pengumuman menyerah (siaran radio kaisar); 2 September 1945 penyerahan resmi ditandatangani di Teluk Tokyo. Sesudahnya Jepang kehilangan wilayah seberang lautnya (Korea, Taiwan, Manchuria, dll.); pelepasan formalnya dikukuhkan kemudian, antara lain lewat Perjanjian San Francisco.
+- Perjanjian San Francisco ditandatangani 8 September 1951, berlaku 28 April 1952: pendudukan Sekutu berakhir, kedaulatan Jepang pulih, Jepang melepas klaim atas Korea dan Taiwan. Okinawa (Ryukyu) tetap di bawah administrasi Amerika Serikat.
+- 15 Mei 1972 Okinawa kembali ke Jepang (Perjanjian Pengembalian Okinawa 1971, berlaku 1972).
+- Rentang ekspansi: 1895-1945 = 50 tahun. Judul final memakai 50 tahun.
