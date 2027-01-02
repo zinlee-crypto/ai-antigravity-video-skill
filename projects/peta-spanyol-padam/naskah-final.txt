@@ -1,0 +1,35 @@
+SPANYOL: MATAHARI PADAM?
+Echoes of History — proyek peta-spanyol-padam, belum dijadwalkan (render/upload hanya atas persetujuan Febry).
+Dasar: bagian Spanyol di ~/workspace/proactivity/2026-12-30-pergeseran-peta-lanjutan/paket-pergeseran-peta-jumat-sabtu.txt
+Format vertikal 9:16, ±68 detik, peta dunia animasi skematis, subtitle karaoke satu kata, WM @Echoes_History_88 50% tengah 56px, tanpa stickman/orang.
+Catatan kaki layar: warna dan garis = skema sederhana, bukan peta resmi. Negara modern dipakai sebagai pendekatan wilayah masa sejarah.
+Netral: pendudukan/kolonialisme disebut jujur ringkas, tanpa glorifikasi dan tanpa gore. Pertanyaan penutup menyerahkan penilaian ke penonton.
+Koreksi terbuka dari paket: (1) frasa "matahari tak pernah tenggelam" tidak diklaim diucapkan Felipe II — frasa itu berasal dari klaim era Carlos V dan melekat pada imperium Spanyol era Felipe II, jadi narasi bilang "katanya" dan "melekat era Felipe II"; (2) "mahkota Portugal jatuh ke tangan Spanyol" diperjelas: Portugal bukan provinsi, institusinya terpisah 1580-1640; (3) "mengambil semuanya sekaligus" diperinci per wilayah 1898; (4) kata "dijual" untuk Filipina dibuang — diserahkan dengan pembayaran kompensasi 20 juta dolar AS lewat Perjanjian Paris; (5) Kuba disebut lepas dari Spanyol 1898 dan merdeka formal 1902, bukan langsung merdeka 1898. Naskah dipadatkan dua putaran agar durasi masuk (rekaman awal ±75 detik video).
+
+ADEGAN 1 — HOOK (peta dunia, Spanyol+koloni oranye/merah)
+Imperium yang matahari katanya tak pernah tenggelam: Spanyol. Dari Meksiko sampai Peru, Karibia sampai Filipina, koloninya membentang dua sisi samudra.
+
+ADEGAN 2 — UNI IBERIA 1580-1640 (Semenanjung Iberia)
+Frasa itu melekat era Felipe II. 1580 mahkota Portugal dipegang raja Spanyol, tapi Portugal bukan provinsi: institusinya terpisah sampai 1640.
+
+ADEGAN 3 — DI BALIK PETANYA (Amerika Latin)
+Di balik peta itu ada pendudukan dan kolonialisme atas penduduk setempat. Luas, tapi fondasinya rapuh.
+
+ADEGAN 4 — AMERIKA LATIN MERDEKA (Meksiko 1821, Kuba+Puerto Riko bertahan)
+Awal 1800-an, Amerika Latin merdeka satu per satu. Meksiko 1821, disusul Amerika Tengah dan Selatan. Kuba, Puerto Riko bertahan.
+
+ADEGAN 5 — TERSISA SEDIKIT (Kuba, Puerto Riko, Filipina, Guam)
+Tersisa Kuba, Puerto Riko, Filipina, dan Guam. Mataharinya menyala, tapi petanya jauh menyusut.
+
+ADEGAN 6 — 1898 SISA ITU HABIS (Perjanjian Paris)
+1898, perang melawan Amerika Serikat mengakhiri sisa itu. Kuba lepas, merdeka formal 1902. Puerto Riko, Guam diserahkan; Filipina diserahkan dengan pembayaran 20 juta dolar, Perjanjian Paris.
+
+ADEGAN 7 — PENUTUP
+Dalam setahun, matahari yang katanya tak pernah tenggelam itu padam. Menurut lo, runtuh karena musuh, atau terlalu besar?
+
+CATATAN FAKTA (verifikasi web 2 Jan 2027):
+- Frasa "imperium yang matahari tak pernah tenggelam": konsep modernnya berasal dari klaim atas imperium Carlos V, lalu melekat pada imperium Spanyol di bawah Felipe II dan penerusnya (abad 16-18). Sumber: https://en.wikipedia.org/wiki/The_empire_on_which_the_sun_never_sets
+- Uni Iberia 1580-1640: uni personal mahkota Portugal dengan Spanyol di bawah raja Habsburg Spanyol (Felipe II, III, IV); Portugal, Kastilia, dan Aragon tetap negara terpisah yang hanya berbagi raja, pemerintahan/institusi/tradisi hukum masing-masing tetap independen — bukan provinsi. Sumber: https://en.wikipedia.org/wiki/Iberian_Union
+- Kemerdekaan Amerika Latin: sebagian besar Amerika Spanyol merdeka pada 1810-an-1820-an (Meksiko 1821); Kuba dan Puerto Riko tetap di bawah Spanyol sampai Perang Spanyol-Amerika 1898. Sumber: https://en.wikipedia.org/wiki/Spanish_American_wars_of_independence
+- Perjanjian Paris 10 Des 1898: Spanyol melepas semua klaim kedaulatan atas Kuba (merdeka formal 1902 sesudah pendudukan AS), menyerahkan Puerto Riko dan Guam, dan menyerahkan Filipina dengan kompensasi 20 juta dolar AS. Sumber: https://en.wikipedia.org/wiki/Treaty_of_Paris_of_1898
+- Sisa wilayah Afrika utara/Guinea Spanyol sesudah 1898 tidak disebut di narasi; yang dibahas sisa koloni besar di Amerika dan Pasifik, jadi "sisa itu habis" merujuk empat wilayah adegan 5.
