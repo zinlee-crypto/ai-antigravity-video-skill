@@ -1,0 +1,7 @@
+Muse TTS bawaan, bahasa Indonesia, speed 108
+Perintah: /opt/hatch/bin/tts speak --language id --speed 108 --text "..." --output <path absolut audio/segN.mp3>
+Suara Asia yang sedang dipakai (pilihan Febry), bukan Gadis, bukan ElevenLabs.
+7 segmen seg1-7.mp3, teks persis naskah-final.txt / SCENES di build.py.
+Durasi segmen (ffprobe): 9,12 + 6,75 + 9,20 + 8,16 + 7,79 + 8,90 + 11,42 = 61,4 detik
+Estimasi video: 61,4 + jeda 0,28x6 + ekor 1,0 = ±64,0 detik.
+Audio belum didengar manusia.
