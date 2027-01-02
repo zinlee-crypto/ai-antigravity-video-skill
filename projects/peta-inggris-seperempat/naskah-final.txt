@@ -1,0 +1,41 @@
+INGGRIS: SEPEREMPAT BUMI, LALU LEPAS SATU-SATU
+Echoes of History — proyek siap render, BELUM dirender/commit/upload. Menunggu keputusan Febry.
+Dasar: ~/workspace/proactivity/2026-12-30-pergeseran-peta-lanjutan/paket-pergeseran-peta-jumat-sabtu.txt bagian 2 (Inggris).
+Format vertikal 9:16 1080x1920, 7 adegan, ±66 detik, peta dunia skematis, judul persisten, kapsul, karaoke satu kata, WM @Echoes_History_88 50% tengah 56px, tanpa stickman.
+Catatan kaki layar: warna dan garis = skema sederhana, bukan peta resmi. Poligon negara modern diwarnai per era, bukan batas historis resmi.
+Netral, tanpa glorifikasi kolonial; pertanyaan penutup menyerahkan penilaian ke penonton.
+
+KOREKSI TERBUKA DARI PAKET DASAR:
+- "Lebih dari seperempat daratan" TIDAK dipakai: 35,5 juta km² = ±24% total daratan bumi; angka di atas seperempat (±26,7%) hanya bila Antarktika dikecualikan dari penyebut. Narasi memakai "sekitar seperempat daratan bumi".
+- "Inggris" di judul dipertahankan, tapi narasi menegaskan pusatnya Britania Raya, bukan cuma Inggris.
+- Partisi 1947 disebut jujur (jutaan mengungsi, banyak tewas) tanpa angka korban/pengungsi karena estimasi dipersengketakan lebar.
+- Hong Kong 1 Juli 1997 disebut penutup simbolis, BUKAN akhir resmi.
+- Penutup paket "tinggal kepulauan kecil di Atlantik Utara" dibuang: 14 wilayah seberang laut Britania masih ada, tersebar global (termasuk Gibraltar, Bermuda, Falkland).
+
+ADEGAN 1 — HOOK (peta puncak, giant SEPEREMPAT BUMI, kapsul AWAL 1920-AN)
+Pernah ada imperium menguasai sekitar seperempat daratan bumi di awal seribu sembilan ratus dua puluhan. Imperium Britania, berpusat di Britania Raya, bukan cuma Inggris.
+
+ADEGAN 2 — PUNCAK 35,5 JUTA KM²
+Di puncaknya, petanya dari Kanada sampai Australia, India sampai Afrika. Sekitar tiga puluh lima koma lima juta kilometer persegi, terbesar dalam sejarah.
+
+ADEGAN 3 — 1947 INDIA + PAKISTAN (kapsul 1947)
+Tapi retaknya mulai. Tahun seribu sembilan ratus empat puluh tujuh, India dan Pakistan merdeka lewat partisi yang memaksa jutaan orang mengungsi, banyak yang tewas.
+
+ADEGAN 4 — DEKOLONISASI (kapsul ASIA - AFRIKA - KARIBIA)
+Sesudah itu, Asia, Afrika, dan Karibia merdeka satu per satu. Dalam beberapa dekade, warna imperium di peta menyusut drastis, seperti domino.
+
+ADEGAN 5 — HONG KONG (kapsul 1 JULI 1997)
+Satu Juli seribu sembilan ratus sembilan puluh tujuh, Hong Kong diserahkan ke Tiongkok. Penutup simbolis imperium, tapi bukan akhir resminya.
+
+ADEGAN 6 — 14 WILAYAH SEBERANG LAUT (kapsul 14 WILAYAH SEBERANG LAUT)
+Britania Raya masih punya empat belas wilayah seberang laut, dari Gibraltar dan Bermuda sampai Falkland. Jauh lebih kecil, tapi belum hilang.
+
+ADEGAN 7 — PENUTUP
+Dari seperempat bumi, menyusut kurang dari seabad. Menurut lo, runtuh karena perlawanan rakyatnya, atau karena terlalu besar untuk dipertahankan?
+
+CATATAN FAKTA (cek web 2 Jan 2027):
+- Puncak awal 1920-an ±35,5 juta km², imperium terbesar dalam sejarah, ±24% total daratan bumi (Wikipedia/Guinness via ringkasan; Imperial War Museums: "over one quarter" untuk daratan di luar Antarktika). Narasi aman: "sekitar seperempat".
+- India & Pakistan merdeka tengah malam 14–15 Agustus 1947 lewat partisi British India; jutaan mengungsi (estimasi 10–20 juta) dan korban tewas dipersengketakan (200 ribu–2 juta) — narasi tanpa angka (National Army Museum, Stanford, Wikipedia Partition).
+- Dekolonisasi Asia/Afrika/Karibia menyusul dalam beberapa dekade sesudah 1947.
+- Hong Kong diserahkan ke Tiongkok 1 Juli 1997; disebut penutup simbolis imperium, bukan akhir resmi.
+- 14 UK Overseas Territories masih ada (House of Commons Library; daftar resmi termasuk Gibraltar, Bermuda, Falkland, Cayman, BVI, Anguilla, Montserrat, Turks and Caicos, Pitcairn, St Helena dkk, BIOT, BAT, South Georgia, Akrotiri-Dhekelia).
